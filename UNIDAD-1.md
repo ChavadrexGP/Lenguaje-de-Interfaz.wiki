@@ -4,7 +4,7 @@
 
 ## 1.1 Importancia de la programacion en lenguaje ensmblador
 
-   ### _Lenguaje ensamblador _
+   ### _Lenguaje ensamblador_
 
 ## 1.2 El procesadr y sus registros internos
 ## 1.3 La memoria principal (RAM)
