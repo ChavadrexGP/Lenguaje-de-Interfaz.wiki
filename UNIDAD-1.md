@@ -1,13 +1,13 @@
 # Tema 1 Introduccion al lenguaje ensamblador #
 
 
-> ##     - 1.1 Importancia de la programacion en lenguaje ensmblador ##
+* > ## 1.1 Importancia de la programacion en lenguaje ensmblador ##
 
->>  ###     - _Lenguaje ensamblador_ ###
+     * >> ### _Lenguaje ensamblador_ ###
 
-> > > ####     - El lenguaje ensamblador o assembler (en inglés: assembler language y la abreviación asm) es un lenguaje de programación que se usa en los microprocesadores. Implementa una representación simbólica de los códigos de máquina binarios y otras constantes necesarias para programar una arquitectura de procesador y constituye la representación más directa del código máquina específico para cada arquitectura legible por un programador. Cada [arquitectura de procesador tiene su propio lenguaje ensamblador que usualmente es definida por el fabricante de hardware, y está basada en los mnemónicos que simbolizan los pasos de procesamiento (las instrucciones), los registros) del procesador, las posiciones de memoria y otras características del lenguaje. Un lenguaje ensamblador es por lo tanto específico de cierta [arquitectura de computador física (o virtual). Esto está en contraste con la mayoría de los lenguajes de programación de alto nivel, que idealmente son portables. ####
+         * > > > ####  El lenguaje ensamblador o assembler (en inglés: assembler language y la abreviación asm) es un lenguaje de programación que se usa en los microprocesadores. Implementa una representación simbólica de los códigos de máquina binarios y otras constantes necesarias para programar una arquitectura de procesador y constituye la representación más directa del código máquina específico para cada arquitectura legible por un programador. Cada [arquitectura de procesador tiene su propio lenguaje ensamblador que usualmente es definida por el fabricante de hardware, y está basada en los mnemónicos que simbolizan los pasos de procesamiento (las instrucciones), los registros) del procesador, las posiciones de memoria y otras características del lenguaje. Un lenguaje ensamblador es por lo tanto específico de cierta [arquitectura de computador física (o virtual). Esto está en contraste con la mayoría de los lenguajes de programación de alto nivel, que idealmente son portables. ####
 
->> >     - ![image](https://user-images.githubusercontent.com/111896058/217698917-597b8a95-0cac-43c9-b398-b4f06a0db520.png)
+          * >>> ![image](https://user-images.githubusercontent.com/111896058/217698917-597b8a95-0cac-43c9-b398-b4f06a0db520.png)
 
 ## 1.2 El procesador y sus registros internos
 
