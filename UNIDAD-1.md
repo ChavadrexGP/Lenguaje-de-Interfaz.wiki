@@ -146,7 +146,7 @@
 
 * ### _Interrupciones_
 
-   * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/217984665-574de3f4-90be-4a12-9422-05e3494d80f6.png)"/></p> 
+   * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/217984665-574de3f4-90be-4a12-9422-05e3494d80f6.png"/></p> 
 
    * **int 01h**-->un solo paso
 
