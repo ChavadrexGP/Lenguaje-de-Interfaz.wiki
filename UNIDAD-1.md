@@ -460,15 +460,22 @@ El mensaje será “<<HOLA A TODOS>>” en un archivo llamados saludo.asm”
 > `.186  ;   o   286` <br>
 > `title Programa que muestra un mensaje` <br>
 > `pila segment stack 'stack'  ` <br>
+
 >>    `db 64 dup(?)` <br>
+
 > `pila ends` <br>
 > `datos segment ` <br>
-> `msg db ' <<< HOLA A TODOS >>> $'` <br>
+
+>>>> `msg db ' <<< HOLA A TODOS >>> $'` <br>
+
 > `datos ends` <br>
 > `;` <br>
+
 > `codigo segment` <br>
+
 >>> `assume ds:datos,cs:codigo,ss:pila` <br>
 >>> `principal proc far` <br> 
+
 >>>>> `mov ax,datos`<br>
 >>>>> `mov ds,ax`<br>
 >>>>> `;================= PROGRAMA ===========================`<br>
@@ -483,7 +490,8 @@ El mensaje será “<<HOLA A TODOS>>” en un archivo llamados saludo.asm”
 
 >>> `principal endp` <br>
 
->`codigo ends` <br>
+> `codigo ends` <br>
+
 > `end principal` <br>
 
 * ## 1.8 Desplegado de mensajes en el monitor ##
