@@ -1,7 +1,6 @@
 # Repositorio de la materia de Lenguajes de Intefaz
 
-
-![IA](https://www.seguritecnia.es/wp-content/uploads/2022/03/inteligencia-artificial-900x600.jpg)
+<p align="center"><img src="https://www.seguritecnia.es/wp-content/uploads/2022/03/inteligencia-artificial-900x600.jpg" width="350px"/></p>
 
 ## UNIDADES
 
