@@ -422,10 +422,6 @@ El desplazamiento más el valor del SP nos dará la dirección del objeto al que
 
 * ## 1.7 Proceso de ensamblado y ligado ##
 
-<html>
-<body>
-<!--StartFragment-->
-
 1. El programa utiliza un editor de texto para crear un archivo de texto ASCII, conocido como archivo de código fuente. 
 
 2. El ensamblador lee el archivo de código fuete y produce un archivo de código objeto, una traducción del programa a lenguaje máquina. De manera opcional, produce un archivo de listado. Si ocurre un error, el programador debe regresar al paso 1 y corregir el programa. 
@@ -448,14 +444,44 @@ Ejecución
 
 Para la ejecución del programa simplemente basta teclear su nombre en el prompt de MS-DOS y teclear ENTER. Con esto el programa será cargado en memoria y el sistema procederá a ejecutarlo.
 
---
+Como ensamblar un programa fuente.
 
+Al tener el código fuente en extensión ya hecho con la extensión .asm y si estamos seguros de que este bien escrito y sin errores se procede a compilarlo en un ensamblador. El proceso de ensamblado es el interpretar el código fuente a código objeto, el cual consta del lenguaje máquina.
 
-<!--EndFragment-->
-</body>
-</html>
+Podemos usar cualquier compilador, en este caso se utilizara MASM(macro ensamblador de Microsoft ). MASM reconoce los archivos de tipo .asm y a partir de este código fuente MASM genera un archivo de extensión “.obj” 
 
+Ejemplos de ensamblador ejecutando estas funciones.
 
+Como ejemplo partiremos usado un código fuente que muestra en consola un mensaje. Este se puede escribir en bloc de notas o en NotePad++
 
+El mensaje será “<<HOLA A TODOS>>” en un archivo llamados saludo.asm”
+
+`;saludo.asm.186  ;  
+.186  ;   o   286
+title Programa que muestra un mensaje
+pila segment stack 'stack'  
+   db 64 dup(?)
+pila ends
+datos segment 
+msg db ' <<< HOLA A TODOS >>> $'
+datos ends
+;
+codigo segment
+         assume ds:datos,cs:codigo,ss:pila
+         principal proc far
+                  mov ax,datos
+                  mov ds,ax
+                  ;================= PROGRAMA ===========================
+                  ;lea dx,msg
+                  mov dx,offset msg
+                  mov ah,9
+                  int 21h
+                  ;==================== FIN =============================
+                  mov ah,4ch 
+                  int 21h
+                  ret
+          principal endp
+codigo ends
+end principal`
 
 * ## 1.8 Desplegado de mensajes en el monitor ##
