@@ -456,32 +456,32 @@ Como ejemplo partiremos usado un código fuente que muestra en consola un mensaj
 
 El mensaje será “<<HOLA A TODOS>>” en un archivo llamados saludo.asm”
 
-`;saludo.asm.186  ;  
-.186  ;   o   286
-title Programa que muestra un mensaje
-pila segment stack 'stack'  
-   db 64 dup(?)
-pila ends
-datos segment 
-msg db ' <<< HOLA A TODOS >>> $'
-datos ends
-;
-codigo segment
-         assume ds:datos,cs:codigo,ss:pila
-         principal proc far
-                  mov ax,datos
-                  mov ds,ax
-                  ;================= PROGRAMA ===========================
-                  ;lea dx,msg
-                  mov dx,offset msg
-                  mov ah,9
-                  int 21h
-                  ;==================== FIN =============================
-                  mov ah,4ch 
-                  int 21h
-                  ret
-          principal endp
-codigo ends
-end principal`
+`;saludo.asm.186  ; ` <br>
+`.186  ;   o   286` <br>
+`title Programa que muestra un mensaje` <br>
+`pila segment stack 'stack'  ` <br>
+   `db 64 dup(?)` <br>
+`pila ends` <br>
+`datos segment ` <br>
+`msg db ' <<< HOLA A TODOS >>> $'` <br>
+`datos ends` <br>
+`;` <br>
+`codigo segment` <br>
+         `assume ds:datos,cs:codigo,ss:pila` <br>
+         `principal proc far` <br> 
+                  `mov ax,datos`<br>
+                  `mov ds,ax`<br>
+                  `;================= PROGRAMA ===========================`<br>
+                  `;lea dx,msg` <br>
+                  `mov dx,offset msg` <br>
+                  `mov ah,9` <br>
+                  `int 21h` <br>
+                  `;==================== FIN =============================` <br>
+                  `mov ah,4ch ` <br>
+                  `int 21h` <br>
+                  `ret` <br>
+          `principal endp` <br>
+`codigo ends` <br>
+`end principal` <br>
 
 * ## 1.8 Desplegado de mensajes en el monitor ##
