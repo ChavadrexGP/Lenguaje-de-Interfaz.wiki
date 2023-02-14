@@ -6,50 +6,103 @@
 
          * RESUMEN
 
-             * En esta sección tienes que resumir el contenido de la práctica y organizarlo de manera secuencial.
+             * El acercamiento a un entorno Linux es lo que pretende hacer, como aprender a navergar entre directorios y archivos en Linux atravez de su terminal ademas de como utilizar un editor de codigo en el misma terminal
 
 
 
          * OBJETIVO
 
-             * La introducción de un reporte de práctica debe responder a la pregunta de “¿por qué se ha hecho este trabajo?”.
+             * El aprender el entorno del Sistema operativo Linux que sera utilizado para aprender el lenguaje ensamblador.
 
 
 
          * INTRODUCCIÓN
 
-             * La introducción de un reporte de práctica debe responder a la pregunta de “¿por qué se ha hecho este trabajo?”.
+             * En este reporte se presentara los comandos basicos y lo que utilizamos para movernos y crear lo que teniamos como objetivo.
 
 
 
          * METODOLOGÍA
 
-             * Descripción paso a paso del desarrollo de la práctica.
+             * _Como moverse en el shell de Linux_
+                 
+                 * El sistema de archivo de Linux es complejo a la vez que sencillo ya que solo tienes que aprender los comandos para moverte entre ellos puedes manejar de todos los tipos de archivos ejecutables
 
 
+             * _LISTA DE COMANDOS_
+
+                 * ls --> Lista archivos y carpetas del directorio
+                 * ls - l --> Lista los archivos y carpetas con toda la información de cada uno
+                 * ls - lh --> ista los archivos y carpetas con la información legible para humanos
+                 * cd --> Es el acronimo de "Change Directory" como argumento requiere la ruta
+                 * cd .. --> Nos sirve para volver un directorio "atrás"
+                 * clear --> limpia el texto en la terminal
+                 * mdkir --> Crear un directorio (carpeta)
+                 * rm --> (Remove) sirve para eliminar documentos
+                 * rm -rf --> Sirve para eliminar de formula recursiva
+
+
+             * _Configuracion del entorno de desarrollo_
+
+                 * **1.- Instalar NASM** (Netwide Assembler) el cual es un ensamblador para arquitectura de x86 y uno de los ensambladores mas populares para Linux, para ellos ejecutar el siguiente comando en la Shell:
+
+                 * `sudo apt install nasm`
+
+                 * **2.- Instalar build-essential**: build-essential básicamente es una paquetería que contiene todos lo componentes necesario para compilar software, contiene básicamente la colección del compilador GNU/g++ y algunas otras librerías necesarias para compilar software. Se instala con en siguiente comando:
+
+                 * `sudo apt-get install build-essential`
+
+                 * Hecho lo anterior ya se tiene todo listo para correr un programa el ensamblador
+
+                 * **3.- Instalar en editor de código** (en este caso se utilizara VisualStudioCode)
+
+                 * Para la instalacion de VS es muy sencillo la que en Linux hay un apartado con las aplicaciones mas utilizadas seria la Ubuntu Software en la cual se puede encontrar el VS e instalar como si fuera una app en el Android.
+
+                 * Y ya esta todo listo para poder empezar a programar en VS, por ejemplo con el siguiente código:
+
+                 * ![image](https://user-images.githubusercontent.com/111896058/218649691-779e949e-b448-4e9b-9b47-25b217abb445.png)
+
+
+             * _Para su ejecucion:_
+
+                 * Crear un archivo con la extensión .asm con el código en ensamblador
+
+                 * Una vez hecho el código compilar el archivo .asm a código objeto con el siguiente comando:
+
+                 * `nasm -f elf64 nombre-archivo.asm`
+
+                 * Lo anterior generara un archivo con extensión .o que ahora deberá ser convertido a un ejecutable, para ello se deberá usar el siguiente comando:
+                 * `ld -o nombre-archivo nombre-archivo.o`
+
+                 * Ahora tenemos un archivo con el nombre "nombre_archivo" que esta listo para ser ejecutado como a continuacion:
+
+                 * `./nombre_archivo`
 
          * RESULTADOS
 
-             * Corresponde a los datos obtenidos experimentalmente y tratados estadísticamente. Lo ideal es que utilices tablas para organizar y resumir.
+             * Como resultado se obtuvieron los archivos de ensamblador, objeto y el ejecutable .asm, .o y ejecutable la cual imprimio el mensaje en la pantalla que gracias a una aplicacion de herramienta para mejorar efectos visuales de la ejecucion.
+
+
+             * ![image](https://user-images.githubusercontent.com/111896058/218646626-a9bee939-97e3-4671-ae0f-7ca23d855315.png)
 
 
 
          * ANÁLISIS
 
-             * El propósito de esta es que puedas interpretar y comparar los resultados obtenidos.
+             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
 
 
 
          * CONCLUSIONES
 
 
-             * Es importante que en esta parte puedas responder a las preguntas: ¿qué dicen los datos respecto al experimento?, ¿qué sucedió en la práctica?, ¿qué aprendiste al completar la práctica?
-
+             * Para concluir en la practica se obtubo el manejo basico para navegar entre archivos, se vio como crear una manera correcta de hacer un entorno de trabajo para crear el programa en lenguaje ensamblador.
 
 
          * REFERENCIAS
 
-             * Es fundamental que incluyas las referencias a las cuales hayas consultado durante la práctica.
+             * Código de Ensamblador - Hola Mundo en Ensamblador para LINUX y Procesadores x86. (s. f.). [https://www.lawebdelprogramador.com/codigo/Ensamblador/6228-Hola-Mundo-en-Ensamblador-para-LINUX-y-Procesadores-x86.html](https://www.lawebdelprogramador.com/codigo/Ensamblador/6228-Hola-Mundo-en-Ensamblador-para-LINUX-y-Procesadores-x86.html)
+
 
 
 
