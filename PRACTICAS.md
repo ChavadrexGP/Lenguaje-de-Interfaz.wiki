@@ -31,15 +31,15 @@
 
              * _LISTA DE COMANDOS_
 
-                 * ls --> Lista archivos y carpetas del directorio
-                 * ls - l --> Lista los archivos y carpetas con toda la información de cada uno
+                 * ls      --> Lista archivos y carpetas del directorio
+                 * ls - l  --> Lista los archivos y carpetas con toda la información de cada uno
                  * ls - lh --> ista los archivos y carpetas con la información legible para humanos
-                 * cd --> Es el acronimo de "Change Directory" como argumento requiere la ruta
-                 * cd .. --> Nos sirve para volver un directorio "atrás"
-                 * clear --> limpia el texto en la terminal
-                 * mdkir --> Crear un directorio (carpeta)
-                 * rm --> (Remove) sirve para eliminar documentos
-                 * rm -rf --> Sirve para eliminar de formula recursiva
+                 * cd      --> Es el acronimo de "Change Directory" como argumento requiere la ruta
+                 * cd ..   --> Nos sirve para volver un directorio "atrás"
+                 * clear   --> limpia el texto en la terminal
+                 * mdkir   --> Crear un directorio (carpeta)
+                 * rm      --> (Remove) sirve para eliminar documentos
+                 * rm -rf  --> Sirve para eliminar de formula recursiva
 
 
              * _Configuracion del entorno de desarrollo_
@@ -48,7 +48,7 @@
 
                  * `sudo apt install nasm`
 
-                 * **2.- Instalar build-essential**: build-essential básicamente es una paquetería que contiene todos lo componentes necesario para compilar software, contiene básicamente la colección del compilador GNU/g++ y algunas otras librerías necesarias para compilar software. Se instala con en siguiente comando:
+                 * **2.- Instalar build-essential**: build-essential es una paquetería que contiene todos lo componentes necesario para compilar softwares en Linux, contiene básicamente la colección del compilador GNU/g++ y algunas otras librerías necesarias para compilar software. Se instala con en siguiente comando:
 
                  * `sudo apt-get install build-essential`
 
