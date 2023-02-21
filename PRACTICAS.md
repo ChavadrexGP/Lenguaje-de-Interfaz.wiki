@@ -119,27 +119,91 @@
 
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220245233-62fb1502-6759-4a26-b0c2-8dc4e5252376.png"></p>
 
-            * Este es el sumador realizado en Minecraft como se puede observar 
+            * Este es el sumador realizado en Minecraft como se puede observar, la vista general presentada se realizo una representación de una compuerta lógica XOR y una AND. 
 
  
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220246028-a275df0b-e7b1-4f22-a996-4780c824413e.png"></p>
 
+            * En esta vista se puede apreciar de mejor forma las dos lamparas que serán la salidas.
+
 
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220246365-a42bacd6-9d32-43ce-a3bc-64f627b52c18.png"></p>
 
+            * Hay dos entradas la A y B y la salida CR es el Carrier que resulta de la compuerta AND. 
+
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220247290-860dc2dc-37bd-4b21-b811-310dbe9ab5d2.png"></p>
 
+            * Ahora se prueba activar una palanca la cual seria que la entrada A es 1 y la B es 0 y se puede observar que la lampara que sale del XOR es la que enciende.
 
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220247493-af05c9f8-6954-4812-8b9a-cd37f7dc710f.png"></p>
 
+            * Al activar la palanca B en 1 y la A en 0 se enciende de igual forma la lampara XOR.
+
+
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220248834-8f6065ac-8f1e-4a70-8614-946842cec2db.png"></p>
+
+            * Al tener ambas entradas en 1 se enciende la lampara del Carrier.
 
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220248966-cc14940d-d637-4ba2-876b-4defba5c62a4.png"></p>
 
+            * Al final probamos en no mandar nada ósea tener ambas entradas en 0 y no se encenderá ninguna lampara.
+
+
         * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220249182-b671c923-2a84-4774-92bd-a06b017cbb29.png"></p>
+
+            * Y eso seria todo de como es el funcionamiento de esta representación de compuertas lógicas.
+
 
 
     * ### PRACTICA 2
+
+        * RESUMEN
+
+             * 
+
+
+         * OBJETIVO
+
+             * 
+
+
+
+         * INTRODUCCIÓN
+
+             * 
+
+
+         * METODOLOGÍA
+
+             * _Como moverse en el shell de Linux_
+                 
+                 
+
+         * RESULTADOS
+
+             * 
+
+
+
+         * ANÁLISIS
+
+             * .
+
+
+
+         * CONCLUSIONES
+
+
+             * 
+
+
+         * REFERENCIAS
+
+             * 
+
+
+
+
 
 * ## UNIDAD 3
 
