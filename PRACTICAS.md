@@ -110,6 +110,37 @@
 
 * ## UNIDAD 2
 
+    * ### PRACTICA 1
+
+        * [SUMADOR EN MINECRAFT (Link del video)](https://youtu.be/t8mqaGkXwt8)
+
+        * En esta practica se hizo un medio sumador en Minecraft.
+        
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220245233-62fb1502-6759-4a26-b0c2-8dc4e5252376.png"></p>
+
+            * Este es el sumador realizado en Minecraft como se puede observar 
+
+ 
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220246028-a275df0b-e7b1-4f22-a996-4780c824413e.png"></p>
+
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220246365-a42bacd6-9d32-43ce-a3bc-64f627b52c18.png"></p>
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220247290-860dc2dc-37bd-4b21-b811-310dbe9ab5d2.png"></p>
+
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220247493-af05c9f8-6954-4812-8b9a-cd37f7dc710f.png"></p>
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220248834-8f6065ac-8f1e-4a70-8614-946842cec2db.png"></p>
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220248966-cc14940d-d637-4ba2-876b-4defba5c62a4.png"></p>
+
+        * <p align="center"><img width="760" src="https://user-images.githubusercontent.com/111896058/220249182-b671c923-2a84-4774-92bd-a06b017cbb29.png"></p>
+
+
+    * ### PRACTICA 2
+
 * ## UNIDAD 3
 
 * ## UNIDAD 4
