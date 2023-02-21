@@ -159,47 +159,98 @@
 
         * RESUMEN
 
-             * 
+             * En la practica se vio el uso de el ensamblador en la terminal de Linux y se probo la funcionalidad con un simple mensaje de "Hola mundo,  nos gusta programar!"
 
 
          * OBJETIVO
 
-             * 
+             * Instalar las paqueterías para lenguaje ensamblador y aprender lo básico de un programa en ensamblador.
 
 
 
          * INTRODUCCIÓN
 
-             * 
+             * En introducción el ensamblador es el lenguaje de bajo nivel por excelencia el cual es y fue la base para la creación de programas y desarrollo de la lógica de los aprendices. Tiene un gran control con los registros del procesador y es lo que nos hará aprender como funciona todo.
 
 
          * METODOLOGÍA
 
-             * _Como moverse en el shell de Linux_
-                 
-                 
+             * _Instalación de paqueterías_
+
+                 * Primero se abre una termina en Linux y después se escribirá `sudo apt install nasm` despues ingresas la contraseña y se ejecutara la instalación. NASM es un ensamblador de plataformas, es decir un programa que convierte el código fuente en lenguaje ensamblador en código objeto.
+
+                 * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/220257736-3942aa5e-8486-415f-8580-62163c59e380.png"></p>   
+
+             * _Creación de código_
+
+                 * Despues se creara el archivo .asm (ensamblador) con el codigo necesario para hacer lo que se requiere para la practica 
+
+
+                 * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/220257965-182a3986-3f99-4a64-8e1f-7ce949510ecc.png"></p>  
+ 
+
+                 * En arquitecturas Intel (que será la elegida por nosotros) podemos distinguir un total de 8 registros:
+
+                     * **EAX (Extended Accumulator Register)** – Destacamos dos funcionalidades de uso común para este tipo de registro: Almacenar el valor de retorno de una función y utilizarlo como contenedor para resolver sencillas operaciones matemáticas. Es un registro volátil, dado que su valor no es almacenado. A pesar de que se establezca el valor de retorno de una función al contenido del mismo.
+
+                     * **EBX (Extended Base Register)** - Suele utilizarse como apoyo para acelerar el cálculo de operaciones. Es un registro no volátil.
+                     * **ECX (Extended Counter Register)** – Registro volátil que puede ser utilizado como contador de bucle o contenedor de parámetros que sean pasado a funciones
+                     * **EDX (Extended Data Register)** – Registro volátil usado mayormente como parámetro para funciones. Normalmente se usa también para almacenar variables a corto plazo dentro de una función.
+                     * **ESI (Extended Source Index)**– Registro no volátil que normalmente es usado como puntero. Es utilizado por aquellas funciones que requieren un origen y un destino para los datos que se utilizan. Apuntando este al origen en todo momento.
+                     * **EDI (Extended Destination Index)** - Al igual que el registro ESI, es no volátil y usado como puntero, a diferencia de que este apunta al destino siempre.
+                     * **EBP (Extended Base Pointer)** – Registro no volátil con dos usos comunes según el compilador que utilicemos, así puede desempeñar el papel de un registro como otro cualquiera o ser el puntero al marco de pila.
+                     * **ESP (Extended Stack Pointer)** – Almacena un puntero a la parte inferior de la pila. Tras ejecutar una función el valor que tenía el registro al principio debe de coincidir con el asociado tras la función
+                     * **EIP (Extended Instruction Pointer)**
+
+                     * **MOV EBX, EDX :** En éste caso mueve la totalidad del registro DX a la totalidad del registro BX, en éste caso se está trabajando con los registros en forma extendida (32 bits), pero hay que tener precaución ya que el procesador 8086 no interpretará correctamente ésta instrucción (El procesador 8086 es obsoleto por ésta desventaja y otras más, por ejemplo sólo puede direccionar 1 MB), además el debug no puede interpretar ésta instrucción.
+                     * **mov:** Es una abreviatura para “move” y sirve para mover un valor.
+                     * **int:** Indica al procesador que se quiere realizar una interrupción del sistema.
+                     * **0x80:** Es un numero hexadecimal que indica que se quiere realizar una llamada al sistema.
+     
+             * _Continuación de la ejecución del programa_
+
+                 * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/220257884-0effa627-15a9-4829-8c51-b18ae809d614.png"></p>  
+
+
+                 * Una vez que estamos dentro de la ruta ahora ingresaremos el primer código que es `nasm -f elf64 hola.asm` y damos enter. La instrucción “-f” especifica el formato del archivo objeto que se generara. El “elf64” solo dice que el formato será un archivo para sistemas de 64 bits. 
+
+                 * Despues escribimos `ld -o hola hola.o` y damos enter. La “ld” es para utilizar un enlazador que enlaza objetos y bibliotecas para crear un archivo ejecutable. 
+
+                 * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/220257908-7f9dc167-24db-433e-95c5-0665606c6b65.png"></p>                   
+
+                 * Al final lo que queda es escribir ./hola para que nos ejecute nuestro archivo llamado "hola" que nos creó y muestre el mensaje en la consola.
+
+
+                 * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/220257924-b21f0462-929d-4009-9611-e5c5bc180b15.png"></p>  
+
 
          * RESULTADOS
 
-             * 
+             * <p align="center"><img src="https://user-images.githubusercontent.com/111896058/220257945-ffecd885-7acc-4d08-a116-515fa04da986.png"></p>  
+
+             * Despues de que s ejecutaron los pasos anteriormente mencionados podremos ver exitosamente el mensaje que queremos mostrar que creamos en el ensamblador
 
 
 
          * ANÁLISIS
 
-             * .
+             * En esta practica introductoria al mundo del lenguaje ensamblador es fácil de realizar ya que solo imprime un mensaje el cual aparece en la consola de Linux.
 
 
 
          * CONCLUSIONES
 
 
-             * 
+             * Para concluir esta practica podemos decir que el lenguaje ensamblador es el inicio de toda lógica para el desarrollo de aplicaciones ya que trabaja directamente con los registros del procesador.
 
 
          * REFERENCIAS
 
-             * 
+             *  Código de Ensamblador - Hola Mundo en Ensamblador para LINUX y Procesadores x86. (s. f.).[https://www.lawebdelprogramador.com/codigo/Ensamblador/6228-Hola-Mundo-en-Ensamblador-para-LINUX-y-Procesadores-x86.html](https://www.lawebdelprogramador.com/codigo/Ensamblador/6228-Hola-Mundo-en-Ensamblador-para-LINUX-y-Procesadores-x86.html)
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
 
 
 
