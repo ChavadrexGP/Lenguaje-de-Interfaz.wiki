@@ -4,6 +4,8 @@
 
 ## UNIDADES
 
+* ### [Practicas](https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/wiki/PRACTICAS)
+
 * ### [Unidad 1](https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/wiki/UNIDAD-1)                           
 
 * ### [Unidad 2](https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/wiki/UNIDAD-2)
