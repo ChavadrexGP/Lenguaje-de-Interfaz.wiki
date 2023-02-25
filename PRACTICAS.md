@@ -274,28 +274,31 @@
 
          * METODOLOGÍA
 
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221333961-27a5c9db-039e-4ad3-99df-0cb50a65bc50.png"> </p>
 
-
+             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
 
 
          * RESULTADOS
 
-             * 
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221336156-34ebc840-cbdf-49dd-b72e-759975485d3a.png"> </p>
 
 
 
          * ANÁLISIS
 
-             * 
+             * En esta practica se realizo lo basico de una suma de 2 digitos. 
 
 
 
          * CONCLUSIONES
 
 
-             * 
+             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
 
 
          * REFERENCIAS
