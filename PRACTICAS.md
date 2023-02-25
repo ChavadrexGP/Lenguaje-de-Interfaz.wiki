@@ -307,23 +307,25 @@
 
             * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
 
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+
 
     * ### PRACTICA 4
 
          * RESUMEN
 
-             * La practica se trata de sumar dos digitos e imprimirlos en la pantalla
+             * La practica se trata de restar dos digitos e imprimirlos en la pantalla es similar a la practica anterior solo cambian algunos comandos.
 
 
          * OBJETIVO
 
-             * El hacer funcional el sumar dos digitos.
+             * El hacer funcional el restar dos digitos.
 
 
 
          * INTRODUCCIÓN
 
-             * En este reporte se presentara la suma de dos digitos el cual se mostrara en la pantalla es una cosa simple para seguir practicando.
+             * En este reporte se presentara la resta de dos digitos el cual se mostrara en la pantalla es un codigo similar al anterior practica ya que solo cambian agunas cosas que hace que el ensamblador haga la resta.
 
 
 
@@ -336,7 +338,7 @@
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338141-2d1505a1-ef01-40d9-a863-e8b469a9f7b8.png"> </p>
 
-             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
+             * El codigo tiene la misma estructura de la practica anterior ya que seria la parte contraria a la suma.
 
 
          * RESULTADOS
@@ -347,14 +349,14 @@
 
          * ANÁLISIS
 
-             * En esta practica se realizo lo basico de una suma de 2 digitos. 
+             * En esta practica se realizo lo basico de una resta de 2 digitos y que con pocos cambios puede hacer muchas cosas distintas. 
 
 
 
          * CONCLUSIONES
 
 
-             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
+             * Para concluir en esta practica la resta realizada es una resta simple y es lo basico para un programa en ensamblador asi como el anterior ejercicio.
 
 
          * REFERENCIAS
@@ -363,23 +365,24 @@
 
             * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
 
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+
 
     * ### PRACTICA 5
 
          * RESUMEN
 
-             * La practica se trata de sumar dos digitos e imprimirlos en la pantalla
+             * La practica se trata de multiplicar dos digitos e imprimirlos en la pantalla
 
 
          * OBJETIVO
 
-             * El hacer funcional el sumar dos digitos.
-
+             * MUltiplicar dos digitos con el lenguaje ensamblador
 
 
          * INTRODUCCIÓN
 
-             * En este reporte se presentara la suma de dos digitos el cual se mostrara en la pantalla es una cosa simple para seguir practicando.
+             * En este reporte se presentara la multiplicacion de dos digitos los cuales se imprimiran en la pantalla
 
 
 
@@ -391,7 +394,9 @@
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338236-922542bc-544c-4189-aad6-c99631be4cdd.png"> </p>
 
-             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
+             * El codigo almacena primero los digitos a multiplicar y se continua con lo basico para imprimir el resultado y terminar la practica 
+             
+             * **MUL**. El ensamblador asume que el multiplicando sera del mismo tamaño que el del multiplicador, por lo tanto multiplica el valor almacenado en el registro que se le da como operando por el que se encuentre contenido en AH si el multiplicador es de 8 bits o por AX si el multiplicador es de 16 bits.
 
 
          * RESULTADOS
@@ -402,14 +407,14 @@
 
          * ANÁLISIS
 
-             * En esta practica se realizo lo basico de una suma de 2 digitos. 
+             * En la practica se hicieron nuevas cosas para poder multiplicar dos digitos y se utilizaron nuevos codigos como el `mul` 
 
 
 
          * CONCLUSIONES
 
 
-             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
+             * Para concluir en esta practica se aplicaron instrucciones nuevas que ayudaron a poder multiplicar los dos digitos y asi poder hacer la practica con exito.
 
 
          * REFERENCIAS
@@ -418,23 +423,25 @@
 
             * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
 
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+
 
     * ### PRACTICA 6
 
          * RESUMEN
 
-             * La practica se trata de sumar dos digitos e imprimirlos en la pantalla
+             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
 
 
          * OBJETIVO
 
-             * El hacer funcional el sumar dos digitos.
+             * Hacer que dos digitos se dividan con exito.
 
 
 
          * INTRODUCCIÓN
 
-             * En este reporte se presentara la suma de dos digitos el cual se mostrara en la pantalla es una cosa simple para seguir practicando.
+             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
 
 
 
@@ -447,8 +454,9 @@
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
 
-             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
+             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
 
+             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
 
          * RESULTADOS
 
@@ -459,14 +467,15 @@
 
          * ANÁLISIS
 
-             * En esta practica se realizo lo basico de una suma de 2 digitos. 
+             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
 
 
 
          * CONCLUSIONES
 
 
-             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
+             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
+y al parecer se realizo la operacion de forma exitosa.
 
 
          * REFERENCIAS
@@ -474,6 +483,8 @@
             * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
 
             * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
 
 
 
