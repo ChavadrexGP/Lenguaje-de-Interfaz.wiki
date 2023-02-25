@@ -303,10 +303,177 @@
 
          * REFERENCIAS
 
-             * 
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+
+    * ### PRACTICA 4
+
+         * RESUMEN
+
+             * La practica se trata de sumar dos digitos e imprimirlos en la pantalla
+
+
+         * OBJETIVO
+
+             * El hacer funcional el sumar dos digitos.
 
 
 
+         * INTRODUCCIÓN
+
+             * En este reporte se presentara la suma de dos digitos el cual se mostrara en la pantalla es una cosa simple para seguir practicando.
+
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338141-2d1505a1-ef01-40d9-a863-e8b469a9f7b8.png"> </p>
+
+             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
+
+
+         * RESULTADOS
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338174-0a584d89-3140-427c-a556-1aa1d3215d76.png"> </p>
+
+
+
+         * ANÁLISIS
+
+             * En esta practica se realizo lo basico de una suma de 2 digitos. 
+
+
+
+         * CONCLUSIONES
+
+
+             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
+
+
+         * REFERENCIAS
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+
+    * ### PRACTICA 5
+
+         * RESUMEN
+
+             * La practica se trata de sumar dos digitos e imprimirlos en la pantalla
+
+
+         * OBJETIVO
+
+             * El hacer funcional el sumar dos digitos.
+
+
+
+         * INTRODUCCIÓN
+
+             * En este reporte se presentara la suma de dos digitos el cual se mostrara en la pantalla es una cosa simple para seguir practicando.
+
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338236-922542bc-544c-4189-aad6-c99631be4cdd.png"> </p>
+
+             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
+
+
+         * RESULTADOS
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338253-bbf7d7ab-ecba-444f-8c19-52ca7b621fe1.png"> </p>
+
+
+
+         * ANÁLISIS
+
+             * En esta practica se realizo lo basico de una suma de 2 digitos. 
+
+
+
+         * CONCLUSIONES
+
+
+             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
+
+
+         * REFERENCIAS
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+
+    * ### PRACTICA 6
+
+         * RESUMEN
+
+             * La practica se trata de sumar dos digitos e imprimirlos en la pantalla
+
+
+         * OBJETIVO
+
+             * El hacer funcional el sumar dos digitos.
+
+
+
+         * INTRODUCCIÓN
+
+             * En este reporte se presentara la suma de dos digitos el cual se mostrara en la pantalla es una cosa simple para seguir practicando.
+
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+
+             * El codigo tiene la misma estructura la parte que hace la operacion, y la que imprime en la pantalla el resultado y su distingida forma de finalizar el ejercicio
+
+
+         * RESULTADOS
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
+
+
+
+         * ANÁLISIS
+
+             * En esta practica se realizo lo basico de una suma de 2 digitos. 
+
+
+
+         * CONCLUSIONES
+
+
+             * Para concluir en esta practica el ensamblador tiene muchas cosas peculiares y a la hora de hacer la practica se puede complicar de muchas formas.
+
+
+         * REFERENCIAS
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
 
 
 
