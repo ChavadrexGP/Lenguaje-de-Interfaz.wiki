@@ -1,7 +1,5 @@
 # Tema 2 Introduccion al lenguaje ensamblador #
 
-<p align="center"> <img width="600" height="200" src=""></p>
-
 
 
 * ## 2.1 Ensamblador (y ligador) a utilizar
@@ -45,10 +43,171 @@ Los ciclos numéricos que se utilizan son los siguientes:instrucción jmp, instr
 
 * ## 2.3 Captura básica de cadenas
 
+    * En el lenguaje ensamblador el tipo de dato cadena(string) no está definido, pero para fines de programación, una cadena es definida como un conjunto de localidades de memoria consecutivas que se reservan bajo el nombre de una variable.
+
+    * ### _Instrucciones para el manejo de strings_
+        * Instrucciones para el manejo de strings El lenguaje ensamblador cuenta con cinco instrucciones para el manejo de cadenas:
+LODS (cargar un byte o palabra): carga el registro acumulador (AX o AL) con el valor de la localidad de memoria determinada por DS:SI se incrementa tras la transferencia.
+
+        * En el siguiente ejemplo simplemente capturamos una cadena en un vector y la imprimimos cuantas veces quiera el usuario, en este programa  aprendemos a usar vectores en MASM.
+
+        * Los vectores se pueden declarar de cualquier tipo de dato que una variable cualquiera solo que se especifica la longitud del vector y con que tipo de dato inicia al crearse para ello se utiliza la palabra reservada dup.
+
+    * ### _Ejemplo de declaracion de un vector:_
+
+        * vector db 100 dup(‘$’)
+        * En este caso declaramos un vector de tipo db con una longitud de 100 posiciones y la iniciamos con cadena vacia (‘$’).
+        * Para manejar las posiciones de los vectores se utilizan los registros SI y DI.
+        * Ejemplo del programa usuando un vector para almacenar una cadena digitada por el usuario.
+
+                   .model small
+                   .stack 64
+                   .data
+                   inicio db ‘Repetir Texto..’,10,13,’$’
+                   ingresar db 10,13,’Ingresa tu nombre’, 10,13,’$’
+                   nombre db ‘Su nombre es: $’
+                   repetir db 10,13,’Quiere repetir s/n?’,10,13,’$’
+                   ;Declaracion del vector
+                    vtext db 100 dup(‘$’)
+
+
+                   .code
+                   mov ax,@data
+                   MOV DS,AX
+                   lea dx,inicio
+                   mov ah,09
+                   int 21h
+    
+                   lea dx,ingresar
+                   mov ah,09
+                   int 21h
+                   ;Iniciamos nuestro conteo de si en la posicion 0.
+                   mov si,00h
+                   leer:
+                   mov ax,0000
+                   mov ah,01h
+                   int 21h
+                   ;Guardamos el valor tecleado por el usuario en la posicion si del vector.
+                   mov vtext[si],al
+                   inc si   ;Incrementamos nuestro contador
+                   cmp al,0dh  ;Se repite el ingreso de datos hasta que se teclee un Enter.
+                   ja leer
+                   jb leer
+                   lea dx,nombre
+                   mov ah,09
+                   int 21h
+
+                   ver:
+                   mov dx,offset vtext  ;Imprime el contenido del vector con la misma instrucción de una cadena
+                   mov ah,09h
+                   int 21h
+                   lea dx,repetir  ;imprime si quiere ver de nuevo el texto escrito.
+                   mov ah,09
+                   int 21h
+                   mov ah,01h
+                   int 21h
+                   cmp al,73h ;Si la tecla presiona es una s se repite la impresión del vector.
+
+                   salir:
+                   mov ah,4ch
+                   int 21h
+ 
+                   end
+
+
+* Programa en ejecución:
+
+* <p align="center"> <img width="600"  src="https://user-images.githubusercontent.com/111896058/221332465-ca123043-9ae9-4d69-86ae-4902d11dd6c2.png"></p>
+
 
 
 * ## 2.4 Comparación y prueba
 
+    * La comparación y prueba son instrucciones especiales con las que cuenta el microprocesador, estas son CMP y TEST respectivamente.
+    * ### _Comparación (CMP):_
+       * Esta instrucción compara los dos valores que se le den como parámetros y modifica las banderas de signo (SF), de cero (ZF) y de acarreo (CF) según sea necesario.
 
+       * Ejemplo:
+       * CMP ah,10h: Compara el valor almacenado en el registro ah con el valor 10 hexadecimal.
+    * ### _Prueba (TEST):_
+       * Verifica que los valores que se le introduzcan como parámetros sean iguales relizando la operación lógica AND, no almacena ningún resultado pero modifica banderas según sea necesario.
+       * Ejemplo:
+       * TEST al, 1: Verifica que el valor almacenado en al sea 1.
+
+
+       * <p align="center"> <img width="600"  src="https://user-images.githubusercontent.com/111896058/221333118-2b810928-aa53-4d1d-8411-6d4af5447f6b.png"></p>
 
 * ## 2.5 Saltos
+
+    * Los saltos son instrucciones que permiten al programador cambiar el orden de ejecución del programa según sea necesario, dentro de ensamblador existen dos tipos de salto principales: condicionales e incondicionales.
+
+    * ### _Saltos Incondicionales:_
+
+       * Los saltos incondicionales se utilizan mediante la instrucción JMP, la cual transfiere el control a la línea especificada después de la palabra JMP, la cual puede ser un valor directo o una etiqueta.
+
+       * También se puede contar como un salto incondicional la instrucción CALL, la cual llama una procedimiento y al terminarla devuelve el control a la línea siguiente de donde se inicio la llamada a procedimiento, pero eso se ve con más detalle en la sección 3.1.
+
+       * Ejemplo:
+
+       * **Salto:** Etiqueta a la que se hará referencia para el salto incondicional.
+       * **JMP Salto:** Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto.
+
+    * ### _Saltos Condicionales:_
+
+        * Los saltos condicionales transfieren el control del programa a la ubicación que se les dé como parámetro si al hacer una comparación se cumple la condición establecida en el salto, los saltos condicionales son los siguientes:
+
+
+        * **JA (Jump if Above):**
+
+            * Salta cuando el valor es superior, su condición es equivalente al salto JNBE (Jump if Not Below or Equal).
+
+        * **JAE (Jump if Above or Equal):**
+
+            * Salta cuando el valor es superior o igual, su condición es equivalente al salto JNB (Jump if Not Below).
+
+        * **JB (Jump if Below):**
+
+            * Salta cuando el valor es menor, su condición es equivalente al salto JNAE (Jump if Not Above or Equal).
+
+        * **JBE (Jump if Below or Equal):**
+
+            * Salta cuando el valor es menor o igual, su condición es equivalente al salto JNA (Jump if Not Above).
+
+        * **JE (Jump if Equal):**
+
+            * Salta cuando el valor es igual.
+
+        * **JZ (Jump if Zero):**
+
+            * Salta cuando el valor es cero.
+
+        * **JNE (Jump if Not Equal):**
+
+            * Salta cuando el valor no es igual.
+
+        * **JNZ (Jump if Not Zero):**
+
+            * Salta cuando el valor no es cero.
+
+        * **JG (Jump if Greater):**
+
+            * Salta cuando el valor es mayor, su condición es equivalente al salto JNLE (Jump if Not Less or Equal).
+
+        * **JGE (Jump if Greater or Equal):**
+
+            * Salta cuando el valor es mayor o igual, su condición es equivalente al salto JNL (Jump if Not Less).
+
+        * **JL (Jump if Less):**
+
+            * Salta cuando el valor es menor, su condición es equivalente al salto JNGE (Jump if Not Greater or Equal).
+
+        * **JLE (Jump if Less or Equal):**
+
+            * Salta cuando el valor es menor o igual, su condición es equivalente al salto JNG (Jump if Not Greater).
+
+        * Ejemplo:
+
+        * **Salto:**  Etiqueta a la que se hará referencia para el salto condicional.
+        * **CMP al, bl:** Comparación entre el valor almacenado en al y el almacenado en bl.
+        * **JG Salto:** Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl.
+
