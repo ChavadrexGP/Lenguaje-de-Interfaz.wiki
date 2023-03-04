@@ -504,7 +504,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * En este reporte se realiza el desplazamiento tanto a la izquierda como a la derecha se hace el recorrido en la pila como se muestra en la siguiente imagen de ejemplo el como graficamente funciona este codigo.
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873911-043db3c4-0aff-4520-9539-43d8b3d1a33c.png"> </p>
+             * <p align="center"> <img width="450" src="https://user-images.githubusercontent.com/111896058/222873911-043db3c4-0aff-4520-9539-43d8b3d1a33c.png"> </p>
 
 
          * METODOLOGÍA
@@ -513,6 +513,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * El codigo mostrado se realizo en un archivo .asm
 
+             * DESPLAZAMIENTO A LA DERECHA
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872696-8b19968b-ebb1-4bef-815f-bb63fd0b6f97.png"> </p>
 
@@ -522,6 +523,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * El uso del `shr` es para poder desplazarnos a la derecha del registro y como el codigo dice antes el `shr` indica que se desplazara 2 lugares a la derecha.
 
+             * DESPLAZAMIENTO A LA IZQUIERDA
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872729-287c1188-cc7e-4d05-8be7-0e47558fd55f.png"> </p>
 
