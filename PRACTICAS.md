@@ -515,13 +515,17 @@ y al parecer se realizo la operacion de forma exitosa.
              * El codigo mostrado se realizo en un archivo .asm
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872696-8b19968b-ebb1-4bef-815f-bb63fd0b6f97.png"> </p>
 
              * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
 
              * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
 
              * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872729-287c1188-cc7e-4d05-8be7-0e47558fd55f.png"> </p>
+
 
          * RESULTADOS
 
@@ -578,7 +582,8 @@ y al parecer se realizo la operacion de forma exitosa.
              * El codigo mostrado se realizo en un archivo .asm
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872768-9e73ec44-c5d2-4e91-81ce-ff0eb281f80d.png"> </p> <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872795-208bc292-8b1e-47bc-ab87-4606b34c7107.png"> </p>
+
 
              * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
 
@@ -641,7 +646,7 @@ y al parecer se realizo la operacion de forma exitosa.
              * El codigo mostrado se realizo en un archivo .asm
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872862-fa9dbc72-dff0-4e42-9c12-50016e27d74f.png"> </p> <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872894-5ebff395-4e57-41ec-8ae7-2115cb1e1f47.png"> </p>
 
              * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
 
