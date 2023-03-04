@@ -489,23 +489,22 @@ y al parecer se realizo la operacion de forma exitosa.
             * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
 
 
-    * ### PRACTICA 7 (Desplazamiento izquierda y derecha)
+    * ### PRACTICA 7 (Desplazamiento derecha y izquierda)
 
          * RESUMEN
 
-             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
-
+             * En esta practica se trata de el desplazamiento a la izquierda y derecha en el registro que se recorre de bit por bit
 
          * OBJETIVO
 
-             * Hacer que dos digitos se dividan con exito.
-
+             * Hacer el recorrido en la pila del registro bit por bit a la izquierda y derecha
 
 
          * INTRODUCCIÓN
 
-             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
+             * En este reporte se realiza el desplazamiento tanto a la izquierda como a la derecha se hace el recorrido en la pila como se muestra en la siguiente imagen de ejemplo el como graficamente funciona este codigo.
 
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873911-043db3c4-0aff-4520-9539-43d8b3d1a33c.png"> </p>
 
 
          * METODOLOGÍA
@@ -517,43 +516,52 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872696-8b19968b-ebb1-4bef-815f-bb63fd0b6f97.png"> </p>
 
-             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
+             * El codigo se implemento las cosas basicas para imprimir y recibir pero con ligeros cambios como la seccion para poder hacer un salto de linea en la terminal el cual esta en la parte superior el `.data`.
 
-             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
+             * **SHR**. Utilice SHR para desplazar el operando de la izquierda, que es siempre tratado como sin signo. El número de bits a desplazar viene dado por el operando de la derecha, interpretado como un valor entero entre 0 y 32.
 
-             * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+             * El uso del `shr` es para poder desplazarnos a la derecha del registro y como el codigo dice antes el `shr` indica que se desplazara 2 lugares a la derecha.
 
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872729-287c1188-cc7e-4d05-8be7-0e47558fd55f.png"> </p>
+
+             * El codigo se implemento lo mismo para imprimir y recibir pero con ligeros cambios como la seccion para poder hacer un salto de linea en la terminal el cual esta en la parte superior el `.data`.
+
+             * **SHL**. Utilice SHL para desplazar el operando de la izquierda, que es siempre tratado como sin signo. El número de bits a desplazar viene dado por el operando de la derecha, interpretado como un valor entero entre 0 y 32.
+
+             * El uso del `shl` es para poder desplazarnos a la izquierda del registro y como el codigo dice antes el `shl` indica que se desplazara 2 lugares a la izquierda.
 
 
          * RESULTADOS
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873503-347f2eba-31d8-4d64-ae29-d35f9b2e5743.png"> </p>
 
+             *El resultado del desplazamiento a la derecha
 
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873533-2a316587-95e7-40c1-a90a-df4b0bd9692f.png"> </p>
+
+             *El resultado del desplazamiento a la izquierda
 
          * ANÁLISIS
 
-             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
+             * En esta practica vio como se comporta el desplazamiento de bit por bit en la pila de registros lo cual es una manera de multiplicar un operando, interpretado con signo, por una potencia de 2 y de la misma forma en division dependiendo si va a la izquierda o derecha.
 
 
 
          * CONCLUSIONES
 
 
-             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
-y al parecer se realizo la operacion de forma exitosa.
+             * Para concluir, en la practica se vio una manera de hacer multiplicaciones y divisiones de base 2 en la pila de los registros a traves del desplazamiento.
 
 
          * REFERENCIAS
 
-            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+            * SHL. (s. f.). ehu. (http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador%20AVRs/operadores/shl.htm)
 
-            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+            * SHR.(s. f.) ehu. [http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador+AVRs/operadores/shr.htm](http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador+AVRs/operadores/shr.htm)
 
-            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+            * Ensamblador. (s. f.). Microsoft Word - Esamblador 8086.doc. [https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf](https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf)
 
 
     * ### PRACTICA 8
@@ -594,7 +602,7 @@ y al parecer se realizo la operacion de forma exitosa.
          * RESULTADOS
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873574-90a4df44-d34b-4a20-9b8a-1e85dc0b53f9.png"> </p>
 
 
 
@@ -657,8 +665,7 @@ y al parecer se realizo la operacion de forma exitosa.
          * RESULTADOS
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
-
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873610-bf496cb1-5981-4345-ba91-247797081d9b.png"> </p>
 
 
          * ANÁLISIS
