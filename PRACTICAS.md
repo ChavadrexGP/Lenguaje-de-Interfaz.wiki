@@ -489,6 +489,193 @@ y al parecer se realizo la operacion de forma exitosa.
             * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
 
 
+    * ### PRACTICA 7 (Desplazamiento izquierda y derecha)
+
+         * RESUMEN
+
+             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
+
+
+         * OBJETIVO
+
+             * Hacer que dos digitos se dividan con exito.
+
+
+
+         * INTRODUCCIÓN
+
+             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
+
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+
+             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
+
+             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
+
+             * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+
+         * RESULTADOS
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
+
+
+
+         * ANÁLISIS
+
+             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
+y al parecer se realizo la operacion de forma exitosa.
+
+
+         * REFERENCIAS
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+
+
+    * ### PRACTICA 8
+
+         * RESUMEN
+
+             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
+
+
+         * OBJETIVO
+
+             * Hacer que dos digitos se dividan con exito.
+
+
+
+         * INTRODUCCIÓN
+
+             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
+
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+
+             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
+
+             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
+
+             * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+
+         * RESULTADOS
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
+
+
+
+         * ANÁLISIS
+
+             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
+y al parecer se realizo la operacion de forma exitosa.
+
+
+         * REFERENCIAS
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+
+
+    * ### PRACTICA 9
+
+         * RESUMEN
+
+             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
+
+
+         * OBJETIVO
+
+             * Hacer que dos digitos se dividan con exito.
+
+
+
+         * INTRODUCCIÓN
+
+             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
+
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo mostrado se realizo en un archivo .asm
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338431-c86be1ab-eedb-4a27-a3a3-a0b52ad53da0.png"> </p>
+
+             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
+
+             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
+
+             * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+
+         * RESULTADOS
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/221338455-cd3258cf-652d-4552-a88f-9649a1d48212.png"> </p>
+
+
+
+         * ANÁLISIS
+
+             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
+y al parecer se realizo la operacion de forma exitosa.
+
+
+         * REFERENCIAS
+
+            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+
+            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+
+            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
 
 * ## UNIDAD 3
 
