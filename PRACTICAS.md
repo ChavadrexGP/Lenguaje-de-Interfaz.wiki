@@ -537,11 +537,11 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873503-347f2eba-31d8-4d64-ae29-d35f9b2e5743.png"> </p>
 
-             *El resultado del desplazamiento a la derecha
+             * El resultado del desplazamiento a la derecha
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222873533-2a316587-95e7-40c1-a90a-df4b0bd9692f.png"> </p>
 
-             *El resultado del desplazamiento a la izquierda
+             * El resultado del desplazamiento a la izquierda
 
          * ANÁLISIS
 
@@ -559,7 +559,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
             * SHL. (s. f.). ehu. (http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador%20AVRs/operadores/shl.htm)
 
-            * SHR.(s. f.) ehu. [http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador+AVRs/operadores/shr.htm](http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador+AVRs/operadores/shr.htm)
+            * SHR.(s. f.) ehu. [http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador+AVRs/operadores/shr.htm](http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador+AVRs/operadores/shr.htm). 
 
             * Ensamblador. (s. f.). Microsoft Word - Esamblador 8086.doc. [https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf](https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf)
 
@@ -568,19 +568,16 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESUMEN
 
-             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
-
+             * La practica consta de hacer la rotacion a la izquierda, las rotaciones a la izquierda **(ROL y RCL)** desplazan a la izquierda los bits del registro designado. Las instrucciones de rotación a la izquierda estipulan datos lógicos (sin signo) y aritméticos (con signo)
 
          * OBJETIVO
 
-             * Hacer que dos digitos se dividan con exito.
-
+             * Realizar la rotacion hacia la izquierda en la pila del registro
 
 
          * INTRODUCCIÓN
 
-             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
-
+             * En este reporte se realiza la rotacion a la izquierda de la pila y las rotaciones a la izquierda (ROL y RCL) desplazan a la izquierda los bits del registro designado. 
 
 
          * METODOLOGÍA
@@ -593,11 +590,11 @@ y al parecer se realizo la operacion de forma exitosa.
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872768-9e73ec44-c5d2-4e91-81ce-ff0eb281f80d.png"> </p> <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872795-208bc292-8b1e-47bc-ab87-4606b34c7107.png"> </p>
 
 
-             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
+             * El codigo implementa la base para mostrar mensaje y recibir ademas de la seccion `.data` la cual en esa seccion se implementa el salto de linea y la reutilizacion del hola mundo para poder hacer un mesaje con mas contenido.
 
-             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
+             * **ROL**. El ROL desplaza el bit de mas a la izquierda del BL a la posición vacante de mas a la derecha. La segunda y tercera operaciones ROL realizan la rotación de los tres bits de mas a la izquierda.
 
-             * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+ 
 
          * RESULTADOS
 
@@ -608,43 +605,39 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * ANÁLISIS
 
-             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
+             * En esta practica se roto a la izquierda del registro para obtener el resultado que se hizo 128 veces la rotacion
 
 
 
          * CONCLUSIONES
 
 
-             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
-y al parecer se realizo la operacion de forma exitosa.
+             * Para concluir, en la practica de realizo con exito la rotacion a la izquierda del registro. 
 
 
          * REFERENCIAS
 
-            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
 
-            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+            * J., & Profile, V. M. C. (s. f.). Ensamblador I: 6.4. CORRIMIENTO Y ROTACION. [http://ensam1.blogspot.com/2005/09/64-corrimiento-y-rotacion.html](http://ensam1.blogspot.com/2005/09/64-corrimiento-y-rotacion.html)
 
-            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+            * Ensamblador. (s. f.). Microsoft Word - Esamblador 8086.doc. [https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf](https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf)
+
 
 
     * ### PRACTICA 9
 
          * RESUMEN
 
-             * La practica de dividir dos digitos los cuales se añaden nuevas instrucciones para poder maniobrar los registros.
-
+             * La practica consta de hacer la rotacion a la derecha, las rotaciones a la derecha **(ROR y RCR)** desplazan a la derecha los bits en el registro designado. Las instrucciones de rotación a la derecha estipulan datos lógicos (sin signo) o aritméticos (con signo)
 
          * OBJETIVO
 
-             * Hacer que dos digitos se dividan con exito.
-
+             * Realizar la rotacion hacia la derecha en la pila del registro
 
 
          * INTRODUCCIÓN
 
-             * En este reporte se muestra la division de dos digitos los cuales se almacenan en los registros **bx** y **dx**
-
+             * En este reporte el ROR provoca que la bandera de acarreo participe en la rotación. Cada bit que se desplaza fuera de la derecha se mueve al CF y el bit del CF se mueve a la posición vacante de la izquierda. 
 
 
          * METODOLOGÍA
@@ -656,11 +649,9 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872862-fa9dbc72-dff0-4e42-9c12-50016e27d74f.png"> </p> <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/222872894-5ebff395-4e57-41ec-8ae7-2115cb1e1f47.png"> </p>
 
-             * El codigo implementa una nueva instruccion la cual es el `div` y continua con la forma de imprimir el resultado y para terminar el codigo
+             * El codigo implementa la base para mostrar mensaje y recibir ademas de la seccion `.data` la cual en esa seccion se implementa el salto de linea y la reutilizacion del hola mundo para poder hacer un mesaje con mas contenido.
 
-             * **DIV**. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX
-
-             * Ademas de utilizar el **XOR** el cual su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. 
+             * **ROR**. El ROR desplaza el bit de mas a la derecha del BH a la posición vacante de mas a la izquierda. La segunda y tercera operaciones ROR realizan la rotación de los tres bits de mas a la derecha.
 
          * RESULTADOS
 
@@ -670,24 +661,23 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * ANÁLISIS
 
-             * En esta practica se dividio dos digitos de forma satisfactoria implementando nuevas funciones o codigos de ensamblador.
+             * En esta practica se realizo la rotacion a la derecha del registro hasta el 128.
 
 
 
          * CONCLUSIONES
 
 
-             * Para concluir, en esta practica se avanzo un poco con nuevas cosas para poder dividir dos digitos en el ensamblador
-y al parecer se realizo la operacion de forma exitosa.
+             * Para concluir, se roto hacia la derecha exitosamente hasta el 128 que se tiene que convetir en el numero ASCII y es la p.
 
 
          * REFERENCIAS
 
-            * Principios en ensamblador. (s. f.).[https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html ](https://seguesec.blogspot.com/2011/01/principios-en-ensamblador.html )
+             * J., & Profile, V. M. C. (s. f.). Ensamblador I: 6.4. CORRIMIENTO Y ROTACION. [http://ensam1.blogspot.com/2005/09/64-corrimiento-y-rotacion.html](http://ensam1.blogspot.com/2005/09/64-corrimiento-y-rotacion.html)
 
-            * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.).[https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos)
+            * Ensamblador. (s. f.). Microsoft Word - Esamblador 8086.doc. [https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf](https://www.cs.buap.mx/~mgonzalez/asm_mododir2.pdf)
 
-            * Ensamblador en entorno Linux. (s. f.). webs. [https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf](https://webs.um.es/einiesta/miwiki/lib/exe/fetch.php?media=asm-linux.pdf) 
+
 
 * ## UNIDAD 3
 
