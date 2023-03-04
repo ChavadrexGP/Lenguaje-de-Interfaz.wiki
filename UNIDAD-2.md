@@ -210,3 +210,4 @@ LODS (cargar un byte o palabra): carga el registro acumulador (AX o AL) con el v
         * **CMP al, bl:** Comparación entre el valor almacenado en al y el almacenado en bl.
         * **JG Salto:** Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl.
 
+* ## 2.5 Saltos
