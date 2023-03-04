@@ -210,4 +210,89 @@ LODS (cargar un byte o palabra): carga el registro acumulador (AX o AL) con el v
         * **CMP al, bl:** Comparación entre el valor almacenado en al y el almacenado en bl.
         * **JG Salto:** Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl.
 
-* ## 2.5 Saltos
+* ## 2.6 Ciclos condicionales
+
+    * Dentro de la programación existen ocasiones en la que es necesario ejecutar una misma instrucción un cierto número de veces, el cual no siempre es conocido por el programador o puede cambiar durante la ejecución del programa, para lo que existen los ciclos condicionales, los cuales una vez se cumpla la condición que tienen establecida, dejaran de ejecutarse como ciclo y permitirán que el programa continúe con su flujo normal.
+
+    * En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse haciendo uso de los saltos incondicionales, generando ciclos que se repetirán hasta que se cumpla la condición definida por el programador.
+
+    * Ejemplo:
+
+        * **mov al, 0:** Asigna el valor cero al registro al.
+        * **ciclo:** Etiqueta a la que se hará referencia para el ciclo condicional.
+        * **INC al:** Aumenta en 1 el valor del registro al.
+        * **CMP al, bl :** Comparación entre el valor almacenado en al y el almacenado en bl.
+        * **JL ciclo:** Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta ciclo si el valor de al es menor al de bl.
+
+
+
+* ## 2.7 Incremento y decremento
+    * En ensamblador existen dos instrucciones que cumplen con el propósito de aumentar o reducir el valor contenido dentro de un registro.
+    
+    * ### INC:
+        * Incrementa en uno el valor contenido dentro del registro que se le dé como parámetro.
+    * ### INC al: 
+        * Aumenta en 1 el valor del registro al.
+    * ### DEC:
+        * Reduce en uno el valor contenido dentro del registro que se le dé como parámetro.
+    * ### DEC al: 
+        * Reduce en 1 el valor del registro al.
+
+    * <p align="center"> <img width="600"  src="https://user-images.githubusercontent.com/111896058/222878063-a7605500-a091-4286-9651-a383fee1a787.png"></p>
+
+
+
+
+* ## 2.8 Captura de cadenas con formato
+
+    * El capturar cadenas con formato permite el movimiento, comparación o búsqueda rápida entre bloques de datos, las instrucciones son las siguientes:
+    * ### MOVC:
+        * Esta instrucción permite transferir un carácter de una cadena.
+    * ### MOVW:
+        * Esta instrucción permite transferir una palabra de una cadena.
+    * ### CMPC:
+        * Este comando es utilizado para comparar un carácter de una cadena.
+    * ### CMPW:
+        * Esta instrucción es utilizada para comparar una palabra de una cadena.
+    * ### SCAC:
+        * Esta instrucción permite buscar un carácter de una cadena.
+    * ### SCAW:
+        * Esta instrucción se utiliza para buscar una palabra de una cadena.
+    * ### LODC:
+        * Esta instrucción permite cargar un carácter de una cadena.
+    * ### LODW: 
+        * Esta instrucción es utilizada para cargar una palabra de una cadena.
+    * ### STOC:
+        * Esta instrucción permite guardar un carácter de una cadena.
+    * ### STOW:
+        * Esta instrucción es utilizada para guardar  una palabra de una cadena.
+
+    * <p align="center"> <img width="600"  src="https://user-images.githubusercontent.com/111896058/222878118-23114ff3-ba3e-476a-bd54-5bdf0107b913.png"></p>
+
+
+* ## 2.9 Instrucciones aritméticas
+Dentro de ensamblador se pueden llevar a cabo las 4 instrucciones aritméticas básicas, cada una de ellas cuenta con su propia función:
+Instrucción de Suma ADD:
+Suma los operandos que se le dan y guarda el resultado en el primer operando.
+Ejemplo
+ADD al, bl: Suma los valores guardados en los registros al y bl, almacenando el resultado en al.
+Instrucción de Resta SUB:
+Resta el primer operando al segundo y almacena el resultado en el primero.
+Ejemplo:
+SUB al, bl: Resta el valor de AL al de BL y almacena el resultado en AL.
+Instrucción de multiplicación MUL:
+Multiplica el contenido del acumulador por el operando, a diferencia de los métodos anteriores, solo es necesario indicar el valor por el que se multiplicará, ya que el resultado siempre es almacenado en el registro AX.
+Ejemplo:
+MUL DX: Multiplica el valor del registro acumulador (AX) por el de DX.
+Instrucción de división DIV:
+Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente. Es necesario que DX o AH sean cero antes de la operación por lo que es necesario utilizar el ajuste de división antes del la instrucción DIV
+
+Ejemplo:
+AAM: Ajuste ASCII para la división.
+DIV  bl: Instrucción que divide los valores en ax y bl.
+
+
+* ## 2.10 Manipulación de la pila
+
+
+
