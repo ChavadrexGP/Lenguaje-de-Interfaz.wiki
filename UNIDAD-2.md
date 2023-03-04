@@ -271,28 +271,75 @@ LODS (cargar un byte o palabra): carga el registro acumulador (AX o AL) con el v
 
 
 * ## 2.9 Instrucciones aritméticas
-Dentro de ensamblador se pueden llevar a cabo las 4 instrucciones aritméticas básicas, cada una de ellas cuenta con su propia función:
-Instrucción de Suma ADD:
-Suma los operandos que se le dan y guarda el resultado en el primer operando.
-Ejemplo
-ADD al, bl: Suma los valores guardados en los registros al y bl, almacenando el resultado en al.
-Instrucción de Resta SUB:
-Resta el primer operando al segundo y almacena el resultado en el primero.
-Ejemplo:
-SUB al, bl: Resta el valor de AL al de BL y almacena el resultado en AL.
-Instrucción de multiplicación MUL:
-Multiplica el contenido del acumulador por el operando, a diferencia de los métodos anteriores, solo es necesario indicar el valor por el que se multiplicará, ya que el resultado siempre es almacenado en el registro AX.
-Ejemplo:
-MUL DX: Multiplica el valor del registro acumulador (AX) por el de DX.
-Instrucción de división DIV:
-Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente. Es necesario que DX o AH sean cero antes de la operación por lo que es necesario utilizar el ajuste de división antes del la instrucción DIV
 
-Ejemplo:
-AAM: Ajuste ASCII para la división.
-DIV  bl: Instrucción que divide los valores en ax y bl.
+   * Dentro de ensamblador se pueden llevar a cabo las 4 instrucciones aritméticas básicas, cada una de ellas cuenta con su propia función:
+
+   * ### Instrucción de Suma ADD:
+      * Suma los operandos que se le dan y guarda el resultado en el primer operando.
+
+      * Ejemplo:
+
+          * **ADD al, bl:** Suma los valores guardados en los registros al y bl, almacenando el resultado en al.
+    * ### Instrucción de Resta SUB:
+       * Resta el primer operando al segundo y almacena el resultado en el primero.
+
+       * Ejemplo:
+
+          * **SUB al, bl:** Resta el valor de AL al de BL y almacena el resultado en AL.
+    * ### Instrucción de multiplicación MUL:
+       * Multiplica el contenido del acumulador por el operando, a diferencia de los métodos anteriores, solo es necesario indicar el valor por el que se multiplicará, ya que el resultado siempre es almacenado en el registro AX.
+
+       * Ejemplo:
+
+          * **MUL DX:** Multiplica el valor del registro acumulador (AX) por el de DX.
+    * ### Instrucción de división DIV:
+       * Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente. Es necesario que DX o AH sean cero antes de la operación por lo que es necesario utilizar el ajuste de división antes del la instrucción DIV
+
+       * Ejemplo:
+
+           * **AAM:** Ajuste ASCII para la división.
+           * **DIV  bl:** Instrucción que divide los valores en ax y bl.
 
 
 * ## 2.10 Manipulación de la pila
 
+    * La pila es un grupo de localidades de memoria que se reservan para contar con un espacio de almacenamiento temporal cuando el programa se está ejecutando.
+
+    * La pila es una estructura de datos del tipo LIFO (Last In First Out), esto quiere decir que el último dato que es introducido en ella, es el primero que saldrá al sacar datos de la pila. Para la manipulación de la pila ensamblador cuenta con dos instrucciones especificas, las cuales son las siguientes:
+
+    * ### Push:
+
+       * Esta instrucción permite almacenar el contenido del operando dentro de la última posición de la pila.
+
+       * Ejemplo:
+
+          * _Push ax_   El valor contenido en ax es almacenado en el último espacio de la pila.
+
+    * ### Pop:
+
+       * Esta instrucción toma el último dato almacenado en la pila y lo carga al operando.
+
+       * Ejemplo:
+
+          * _Pop bx_    El valor contenido en el último espacio de la pila se almacena en el registro
+
+       * El siguiente ejemplo muestra como implementar la instrucción XCHG por medio de las instrucciones Push y Pop. Recuerde que la instrucción XCHG intercambia el contenido de sus dos operandos. 
+
+       * _.COMMENT _
+       * Programa: PushPop.ASM 
+       * Descripción: Este programa demuestra el uso de las instrucciones para el manejo de la pila, implementando la instrucción XCHG con Push y Pop 
+
+             MODEL tiny 
+             .CODE 
+             Inicio: ;Punto de entrada al programa 
+             Mov AX,5 ;AX=5 
+             Mov BX,10 ;BX=10 
+             Push AX ;Pila=5 
+             Mov AX,BX ;AX=10 
+             Pop BX ;BX=5 
+             Mov AX,4C00h ;Terminar programa y salir al DOS 
+             Int 21h ; 
+             END Inicio 
+             END
 
 
