@@ -9,19 +9,19 @@
 
     * En ensamblador los procedimientos están conformados por las siguientes partes:
 
-        * **Declaración del procedimiento:**
+        * ### **Declaración del procedimiento:**
 
             * Los procedimientos en ensamblador se declaran mediante la sintaxis nombreprocedimiento Proc [far/near] dependiendo de si es un procedimiento cercano o lejano.
 
-        * **Código del procedimiento:**
+        * ### **Código del procedimiento:**
 
            * Dentro del procedimiento se escribe el código de ensamblador que se quiere utilizar.
 
-        * **Directiva de regreso:**
+        * ### **Directiva de regreso:**
 
             * Antes del final de un procedimiento en ensamblador se escribe la directiva de regreso ret,, la cual regresa el control a la línea desde donde fue llamado el procedimiento.
 
-        * **Terminación del procedimiento:**
+        * ### **Terminación del procedimiento:**
 
             * Para terminar un procedimiento se escribe el nombre del procedimiento seguido de la palabra reservaba endp.
 
@@ -71,40 +71,40 @@
 
 * ## 3.2 Macros
 
-Una macro es un conjunto de instrucciones que pueden ser llamadas utilizando su nombre para ejecutarse dentro de un programa, estas solo se escriben una vez dentro del código y pueden utilizarse las veces que sea necesario.
+    * Una macro es un conjunto de instrucciones que pueden ser llamadas utilizando su nombre para ejecutarse dentro de un programa, estas solo se escriben una vez dentro del código y pueden utilizarse las veces que sea necesario.
 
-En ensamblador la diferencia entre los procedimientos y las macros es que las macros tienen la posibilidad de utilizar parámetros por lo que pueden llevar a cabo tareas que los procedimientos no podrían.
+    * En ensamblador la diferencia entre los procedimientos y las macros es que las macros tienen la posibilidad de utilizar parámetros por lo que pueden llevar a cabo tareas que los procedimientos no podrían.
 
-Las macros constan de tres partes que las definen:
+    * Las macros constan de tres partes que las definen:
 
-Declaración:
+        * ### _Declaración:_
 
-El inicio de una macro se declara escribiendo el nombre que tendrá, seguido de la palabra reservada MACRO y opcionalmente, puede contener parámetros después.
+            * El inicio de una macro se declara escribiendo el nombre que tendrá, seguido de la palabra reservada MACRO y opcionalmente, puede contener parámetros después.
 
-Cuerpo:
+        * ### _Cuerpo:_
 
-Contiene todas las instrucciones que ejecutara la macro cuando sea llamada dentro del programa en ejecución.
+            * Contiene todas las instrucciones que ejecutara la macro cuando sea llamada dentro del programa en ejecución.
 
-Fin:
+        * ### _Fin:_
 
-Toda macro debe terminar con la palabra reservada ENDM para indicar el fin de la misma.
+            * Toda macro debe terminar con la palabra reservada ENDM para indicar el fin de la misma.
 
-Al igual que con los procedimientos, existen dos tipos de macros que son externas e internas, pero son muy fáciles de utilizar de cualquiera de las dos formas, si se desea utilizar una macro externa se escribe la palabra Include seguida del nombre del archivo de texto donde están guardadas las macros antes del código del programa.
+            * Al igual que con los procedimientos, existen dos tipos de macros que son externas e internas, pero son muy fáciles de utilizar de cualquiera de las dos formas, si se desea utilizar una macro externa se escribe la palabra Include seguida del nombre del archivo de texto donde están guardadas las macros antes del código del programa.
 
-Ejemplo:
+`Ejemplo:`
 
-Include Macro.txt                       →         Se enlaza con el archivo Macro.txt.
+`Include Macro.txt   →   Se enlaza con el archivo Macro.txt.`
 
-.model small                                →          Declaración del tamaño del programa.
+`.model small   →   Declaración del tamaño del programa.`
 
-.stack 64                                        →           Declaración de la pila.
+`.stack 64   →    Declaración de la pila.`
 
-.Data                                              →         Inicio del segmento de datos.
+`.Data   →   Inicio del segmento de datos.`
 
-.Code                                             →        Inicio del segmento de código.
+`.Code   →    Inicio del segmento de código.`
 
-Macro1                                         →        Se llama a la macro Macro1.
+`Macro1   →   Se llama a la macro Macro1.`
 
-.Exit                                               →          Inicio del segmento final.
+`.Exit   →    Inicio del segmento final.`
 
-End                                                →          Fin del programa.
+`End   →    Fin del programa.`
