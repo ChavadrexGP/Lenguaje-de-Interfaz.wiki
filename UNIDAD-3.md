@@ -38,28 +38,35 @@
 
                * Los procedimientos externos se crean de la misma forma que los internos pero tienen la diferencia de que están en archivos separados al programa de donde el procedimiento es llamado, por lo que se necesitan instrucciones extra para poder utilizarlos, las cuales son las siguientes:
 
-    * _PUBLIC:_
+               * _PUBLIC:_
 
-Es necesario declarar como publico el procedimiento que se desea utilizar para que sea posible acceder a él desde otro programa.
+                   * Es necesario declarar como publico el procedimiento que se desea utilizar para que sea posible acceder a él desde otro programa.
 
-EXTRN:
+               * _EXTRN:_
 
-Permite abrir procedimientos desde otro programa aunque no se encuentre enlazado directamente.
+                   * Permite abrir procedimientos desde otro programa aunque no se encuentre enlazado directamente.
 
-INCLUDE:
+              * _INCLUDE:_
 
-Enlaza el programa que llama el procedimiento con el que lo contiene, permitiendo utilizarlo como si fuera un procedimiento propio.
+                 * Enlaza el programa que llama el procedimiento con el que lo contiene, permitiendo utilizarlo como si fuera un procedimiento propio.
 
-Ejemplo:
-public imprime               →       Procedimiento dentro del primero archivo declarado como                                                                         publico.
-imprime proc far           →              Declaracion del procedimiento.
-mov ah,09h                     →             Código del procedimiento
-int 21h
-ret                                     →            Directiva de regreso.
-imprime endp                 →            Fin del procedimiento.
+`Ejemplo:`
 
-extrn imprime:near      →             Se incluye el procedimiento externo imprime en el                                                                                           segundo archivo.
-call imprime                   →              Se llama al procedimiento como si fuera local.
+`public imprime   →   Procedimiento dentro del primero archivo declarado como publico.`
+
+`imprime proc far   →   Declaracion del procedimiento.`
+
+`mov ah,09h   →   Código del procedimiento`
+
+`int 21h`
+
+`ret   →   Directiva de regreso.`
+
+`imprime endp   →   Fin del procedimiento.`
+
+`extrn imprime:near   →   Se incluye el procedimiento externo imprime en el segundo archivo.`                                                                             
+
+`call imprime    →    Se llama al procedimiento como si fuera local.`
 
 
 * ## 3.2 Macros
