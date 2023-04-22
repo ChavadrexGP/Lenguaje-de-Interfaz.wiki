@@ -729,7 +729,8 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * REFERENCIAS
 
-             * 
+             * Las instrucciones del ensamblador. (s. f.-b).[ https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino]( https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino)
+
 
 
     * ### PRACTICA 2
@@ -756,7 +757,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
 
 
-             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763467-5bb2389d-b078-4041-b8cc-d1348cbf977a.png)"> </p>
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763467-5bb2389d-b078-4041-b8cc-d1348cbf977a.png"> </p>
 
              
 
@@ -781,7 +782,8 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * REFERENCIAS
 
-             * 
+             * Las instrucciones del ensamblador. (s. f.-b).[ https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino]( https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino)
+
 
     * ### PRACTICA 3
 
@@ -842,23 +844,23 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESUMEN
 
-             * La practica
+             * La practica del if es para ver como son las condiciones aqui en el ensamblador
 
 
 
          * OBJETIVO
 
-             * 
+             * Realizar un if para ver si se cumple la condicion en la practica
 
 
          * INTRODUCCIÓN
 
-             * 
+             * Se vera el codigo de un if basico que basicamente esta relacionado con saltos 
 
 
          * METODOLOGÍA
 
-             * 
+             * _El codigo es:_
 
 
 
@@ -868,7 +870,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESULTADOS
 
-             * 
+             * Logrando el resultado de:
 
 
 
@@ -877,14 +879,13 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * ANÁLISIS
 
-             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
-
+             * La estructura del if es distinta a todo lo conocido en otros lenguajes y se utiliza los saltos con condiciones para lograrlo
 
 
          * CONCLUSIONES
 
 
-             * 
+             * Se cumplio el objetivo de hacer un if y que mostrara el resultado despues de pasar la condicion
 
          * REFERENCIAS
 
@@ -895,23 +896,23 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESUMEN
 
-             * La practica
+             * Esta practica es casi la misma que la anterior ya que solo se le agrega la funcion Else la cual es cuando la condicion if no se cumplio.
 
 
 
          * OBJETIVO
 
-             * 
+             * Que la funcion if no se cumpla y la funcion else entre en accion 
 
 
          * INTRODUCCIÓN
 
-             * 
+             * En la practica se vera como el if no se cumple y la duncion else se ejecuta que en pocas palabras se utilizo un salto condicional.
 
 
          * METODOLOGÍA
 
-             * 
+             * _El codigo es el**** siguiente:_
 
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763355-26af2580-6781-4660-84b6-988e15afdf8f.png"> </p>
@@ -920,7 +921,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESULTADOS
 
-             * 
+             * Y al ejecutarse el Else salio de resultado 0 ya que esa es la condicion dada
 
 
 
@@ -929,14 +930,13 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * ANÁLISIS
 
-             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
-
+             * Se cumplio el utilizar el else conjunto al if en ensamblador solo se agregaron unos pocos pasos mas
 
 
          * CONCLUSIONES
 
 
-             * 
+             * Se realizo exitosamente el conjunto de If/Else en esta practica asi da mucha capacidad para hacer mas cosas en ensamblador 
 
          * REFERENCIAS
 
@@ -946,23 +946,23 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESUMEN
 
-             * La practica
+             * La practica es realizar un ciclo for en ensamblador el cual se utilizo varios elementos nuevos y ya utilizados en esta unidad
 
 
 
          * OBJETIVO
 
-             * 
+             * Hacer un ciclo for en ensamblador 
 
 
          * INTRODUCCIÓN
 
-             * 
+             * En este caso el ciclo for se utilizo para hacer  una sumatoria de numeros de solo un bit
 
 
          * METODOLOGÍA
 
-             * 
+             * _Y el codigo es:_
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763400-da3d7111-5a47-46fa-918e-b4f175cb9359.png"> </p>
 
@@ -970,22 +970,23 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESULTADOS
 
-             * 
+             * Como resultado de la sumatoria del numero 3 es el siguiente:
 
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763411-1827ef64-4fb8-416c-afa2-73aa097bce9a.png"> </p>
 
+             * El cual seria sacar el factorial del numero dado
+
 
          * ANÁLISIS
 
-             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
-
+             * En la practica se realizo la sumatoria del numero gracias al ciclo for
 
 
          * CONCLUSIONES
 
 
-             * 
+             * Se logro todo lo que teniamos que hacer en esta practica implementado varias cosas ya conocidas
 
          * REFERENCIAS
 
