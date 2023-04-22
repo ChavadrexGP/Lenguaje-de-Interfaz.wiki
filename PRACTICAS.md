@@ -992,7 +992,14 @@ y al parecer se realizo la operacion de forma exitosa.
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763400-da3d7111-5a47-46fa-918e-b4f175cb9359.png"> </p>
 
-             
+             * Propósito: Generar un ciclo en el programa.
+
+             * Sintaxis:
+
+                 * LOOP etiqueta
+
+                 * La instrucción loop decrementa CX en 1, y transfiere el flujo del programa a la etiqueta dada como operando si CX es diferente a 1.
+              
 
          * RESULTADOS
 
