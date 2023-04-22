@@ -703,15 +703,31 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * METODOLOGÍA
 
-             * 
+             * _El codigo es:_
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233762135-1ab562cd-b9d3-4b59-924f-93273e0583d6.png"> </p>
 
+             * Propósito: Realiza la conjunción de los operandos bit por bit.
+
+             * Sintaxis:
+
+                * AND destino, fuente
+
+             * Con esta instrucción se lleva a cabo la operación "y" lógica de los dos operandos:
+
+
+                        Fuente Destino | Destino
+                        --------------------------
+                        1 1 | 1
+                        1 0 | 0
+                        0 1 | 0
+                        0 0 | 0
              
+             * El resultado de la operación se almacena en el operando destino.
 
          * RESULTADOS
 
-             * 
+             * El resultado es:
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763456-3a2c080a-6dc7-4ce9-aa64-82e42b7dfa7e.png"> </p>
 
@@ -753,17 +769,30 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * METODOLOGÍA
 
-             * 
-
+             * _Y el codigo es el siguiente_
 
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763467-5bb2389d-b078-4041-b8cc-d1348cbf977a.png"> </p>
 
-             
+             * Propósito: OR inclusivo lógico
+
+             * Sintaxis:
+
+                 * OR destino, fuente
+
+             * La instrucción OR lleva a cabo, bit por bit, la disyunción inclusiva lógica de los dos operandos:
+
+
+                      Fuente Destino | Destino
+                      --------------------------
+                      1 1 | 1
+                      1 0 | 1
+                      0 1 | 1
+                      0 0 | 0
 
          * RESULTADOS
 
-             * 
+             * El resultado es:
 
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763475-e262a53b-96d9-442f-a21f-9a5954bb38d2.png"> </p>
