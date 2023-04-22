@@ -683,4 +683,316 @@ y al parecer se realizo la operacion de forma exitosa.
 
 * ## UNIDAD 3
 
+    * ### PRACTICA 1
+
+         * RESUMEN
+
+             * La practica
+
+
+
+         * OBJETIVO
+
+             * 
+
+
+         * INTRODUCCIÓN
+
+             * 
+
+
+         * METODOLOGÍA
+
+             * 
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233762135-1ab562cd-b9d3-4b59-924f-93273e0583d6.png"> </p>
+
+             
+
+         * RESULTADOS
+
+             * 
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763456-3a2c080a-6dc7-4ce9-aa64-82e42b7dfa7e.png"> </p>
+
+
+         * ANÁLISIS
+
+             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * 
+
+         * REFERENCIAS
+
+             * 
+
+
+    * ### PRACTICA 2
+
+         * RESUMEN
+
+             * La practica
+
+
+
+         * OBJETIVO
+
+             * 
+
+
+         * INTRODUCCIÓN
+
+             * 
+
+
+         * METODOLOGÍA
+
+             * 
+
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763467-5bb2389d-b078-4041-b8cc-d1348cbf977a.png)"> </p>
+
+             
+
+         * RESULTADOS
+
+             * 
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763475-e262a53b-96d9-442f-a21f-9a5954bb38d2.png"> </p>
+
+
+         * ANÁLISIS
+
+             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * 
+
+         * REFERENCIAS
+
+             * 
+
+    * ### PRACTICA 3
+
+         * RESUMEN
+
+             * La practica es para poder identificar si el numero es par o impar utilizando los saltos ya aprendidos anteriormente
+
+
+
+         * OBJETIVO
+
+             * Poder obtener si el numero es par o impar
+
+
+         * INTRODUCCIÓN
+
+             * En la practica se trabajo con saltos para poder comparar si el numero ingresado es par o impar
+
+
+         * METODOLOGÍA
+
+             * _Codigo_
+
+             * El codigo que se realizo en `.asm` para saber cual es el par e impar es: 
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233762628-f67bd92c-c62d-477f-a309-85be4b57de39.png"> </p>
+
+
+             
+
+         * RESULTADOS
+
+             * El resultado obtenido es siguiente
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233762928-786c6b42-3021-4cac-a2bf-b7569b8fc4fb.png"> </p>
+
+
+         * ANÁLISIS
+
+             * Se logro completar el objetivo al hacer esta practica que nos dejo ver cual numero es par e impar
+
+
+         * CONCLUSIONES
+
+
+             * La practica es sencilla pero funcional ya que ayuda a ver cual numero es par o impar
+
+         * REFERENCIAS
+
+             * Las instrucciones del ensamblador. (s. f.).[https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.](https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.)
+             
+             * Las instrucciones del ensamblador. (s. f.-b).[ https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino]( https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino)
+
+
+    * ### PRACTICA 4
+
+         * RESUMEN
+
+             * La practica
+
+
+
+         * OBJETIVO
+
+             * 
+
+
+         * INTRODUCCIÓN
+
+             * 
+
+
+         * METODOLOGÍA
+
+             * 
+
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763295-3afcca01-2c94-4996-92ac-e16aca2db3c7.png"> </p>
+
+             
+
+         * RESULTADOS
+
+             * 
+
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763316-866eb7ca-dfeb-45fe-be3a-c0614517b94f.png"> </p>
+
+
+         * ANÁLISIS
+
+             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * 
+
+         * REFERENCIAS
+
+             * Las instrucciones del ensamblador. (s. f.).[https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.](https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.)
+
+
+    * ### PRACTICA 5
+
+         * RESUMEN
+
+             * La practica
+
+
+
+         * OBJETIVO
+
+             * 
+
+
+         * INTRODUCCIÓN
+
+             * 
+
+
+         * METODOLOGÍA
+
+             * 
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763355-26af2580-6781-4660-84b6-988e15afdf8f.png"> </p>
+
+             
+
+         * RESULTADOS
+
+             * 
+
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763336-80fc8561-1bb2-41fe-ac76-4bdc27f63c18.png"> </p>
+
+
+         * ANÁLISIS
+
+             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * 
+
+         * REFERENCIAS
+
+             * Las instrucciones del ensamblador. (s. f.).[https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.](https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.)
+
+    * ### PRACTICA 6
+
+         * RESUMEN
+
+             * La practica
+
+
+
+         * OBJETIVO
+
+             * 
+
+
+         * INTRODUCCIÓN
+
+             * 
+
+
+         * METODOLOGÍA
+
+             * 
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763400-da3d7111-5a47-46fa-918e-b4f175cb9359.png"> </p>
+
+             
+
+         * RESULTADOS
+
+             * 
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763411-1827ef64-4fb8-416c-afa2-73aa097bce9a.png"> </p>
+
+
+         * ANÁLISIS
+
+             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
+
+
+
+         * CONCLUSIONES
+
+
+             * 
+
+         * REFERENCIAS
+
+             * Las instrucciones del ensamblador. (s. f.).[https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.](https://moisesrbb.tripod.com/unidad5.htm#:~:text=Instrucci%C3%B3n%20JE%20(JZ)&text=Salta%20si%20es%20igual%20o,realiza%20si%20ZF%20est%C3%A1%20activada.)
+             
+             * Las instrucciones del ensamblador. (s. f.-b).[ https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino]( https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino)
+
+
 * ## UNIDAD 4
+
