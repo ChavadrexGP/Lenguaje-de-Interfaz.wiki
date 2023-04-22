@@ -687,18 +687,18 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESUMEN
 
-             * La practica
+             * En la practica se aprendio a utilizar el AND
 
 
 
          * OBJETIVO
 
-             * 
+             * Utilizar el AND en un codigo en ensamblador
 
 
          * INTRODUCCIÓN
 
-             * 
+             * En la practica se utilizo el AND y hacer una operacion simple con el mismo
 
 
          * METODOLOGÍA
@@ -734,14 +734,13 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * ANÁLISIS
 
-             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
-
+             * El objetivo planteado se cuplio ya que se aprendio el uso de ADN en un codigo en ensamblador
 
 
          * CONCLUSIONES
 
 
-             * 
+             * El uso del AND en esta practica se utilizo exitosamente
 
          * REFERENCIAS
 
@@ -753,18 +752,18 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * RESUMEN
 
-             * La practica
+             * Se utilizo el OR para hacer unas operaciones sencillas aqui en ensamblador
 
 
 
          * OBJETIVO
 
-             * 
+             * Utilizar el OR en una operacion en un codigo
 
 
          * INTRODUCCIÓN
 
-             * 
+             * EN la practica se vera el uso del OR en un codigo ensamblador
 
 
          * METODOLOGÍA
@@ -800,14 +799,12 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * ANÁLISIS
 
-             * El objetivo planteado se cuplio ya que se aprendio el proceso de como moverse en Linux y las bases del lenguaje ensamblador.
-
-
+             * El objetivo planteado se cuplio ya que se aprendio el uso del OR en un codigo en ensamblador
 
          * CONCLUSIONES
 
 
-             * 
+             * El OR se implemento correctamente justo como en la practica anterior en AND
 
          * REFERENCIAS
 
@@ -941,7 +938,7 @@ y al parecer se realizo la operacion de forma exitosa.
 
          * METODOLOGÍA
 
-             * _El codigo es el**** siguiente:_
+             * _El codigo es el siguiente:_
 
 
              * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/233763355-26af2580-6781-4660-84b6-988e15afdf8f.png"> </p>
