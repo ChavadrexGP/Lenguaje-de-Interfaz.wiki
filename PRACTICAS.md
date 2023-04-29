@@ -1028,5 +1028,146 @@ y al parecer se realizo la operacion de forma exitosa.
              * Las instrucciones del ensamblador. (s. f.-b).[ https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino]( https://moisesrbb.tripod.com/unidad4.htm#:~:text=Instrucci%C3%B3n%20AND,los%20operandos%20bit%20por%20bit.&text=Con%20esta%20instrucci%C3%B3n%20se%20lleva,Fuente%20Destino%20%7C%20Destino)
 
 
+    * ### PRACTICA 7
+
+         * RESUMEN
+
+             * En la practica se realiza un procedimiento la cual es u conjunto de instrucciones que realizan una tarea y preferentemente solo una que se ha de utilizar en más de una ocasión pero se declara una sola vez en el código fuente.
+
+
+         * OBJETIVO
+
+             * Hacer un procedimiento en ensamblador 
+
+
+         * INTRODUCCIÓN
+
+             * En este caso el procedimiento se guarda en memoria cuando se ensambla y ejecuta y entonces puede ser llamado tantas veces como sea necesario, ahorrando espacio y facilitando el desarrollo de software gracias a que permite organizarlo.
+
+
+         * METODOLOGÍA
+
+             * _Y el codigo es:_
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/235285376-4f04fc34-199a-470a-b758-22c0c71db10a.png"> </p>
+
+             * Los procedimientos deben ser cortos, de no más de una o dos páginas.
+
+              
+
+         * RESULTADOS
+
+             * Como resultado del procedimento es:
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/235285405-ca9f7e36-7074-4a50-b92d-e0fd85f89f5c.png"> </p>
+
+
+
+
+         * ANÁLISIS
+
+             * En la practica el procedimiento mas de una vez solo declarandolo usa sola vez como dice en la explicacion ahorrandonos memoria.
+
+         * CONCLUSIONES
+
+
+             * EL procedimiento es una buena herramienta para llamar a otro, y este a su vez a otro y así sucesivamente
+
+
+         * REFERENCIAS
+
+             * Procedimientos Y Macros En Lenguaje Ensamblador | Monografías Plus. (s. f.). [https://www.monografias.com/docs/Procedimientos-Y-Macros-En-Lenguaje-Ensamblador-FKAL9CYMZ](https://www.monografias.com/docs/Procedimientos-Y-Macros-En-Lenguaje-Ensamblador-FKAL9CYMZ)
+             
+
+
+
+    * ### PRACTICA 8
+
+         * RESUMEN
+
+             * La practica es realizar una macro que es un símbolo definido por el usuario que representa un bloque de una o más líneas fuente de ensamblador.
+
+
+         * OBJETIVO
+
+             * Completar la macro realizada
+
+         * INTRODUCCIÓN
+
+             * Una vez tengas definida una macro tú puedes usarla en tu programa como una directiva de ensamblador o como un mnemónico de ensamblador.
+
+
+         * METODOLOGÍA
+
+             * Estas directivas permiten al usuario definir macros.
+ 
+             * Estas directivas son las siguientes: 
+             
+                 * ENDM 
+                 * ENDR
+                 * EXITM
+                 * LOCAL
+                 * MACRO
+                 * REPT 
+                 * REPTC 
+                 * REPTI.
+
+
+             * _Y el codigo es:_
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/235285427-003512e1-b788-4148-bba1-20f5334c167e.png"> </p>
+
+
+             * Sintaxis
+ 
+                 * ENDM
+                 * ENDR
+                 * EXITM
+                 * LOCAL symbol [,symbol] ...
+                 * name MACRO [argument] ...
+                 * REPT expr
+                 * REPTC formal, actual
+                 * REPTI formal, actual [, actual] ...
+  
+            * Parámetros
+
+                * **actual:** Cadena que se va a cambiar.
+                * **argument:** Nombre de argumento simbólico.
+                * **expr:** Una expresión.
+                * **formal:** Argumento en el cual cada carácter de "actual" (REPTC) o cada "actual" (REPTI) es sustituido.
+                * **name:** Nombre de la macro.
+                * **symbol:** Símbolo local a la macro.
+
+
+
+         * RESULTADOS
+
+             * Y el resultado de la macro es la siguiente:
+
+
+
+             * <p align="center"> <img width="750" src="https://user-images.githubusercontent.com/111896058/235285442-85427900-eb0a-4f5b-a61e-6c30a654b796.png"> </p>
+
+
+
+
+         * ANÁLISIS
+
+             * Cuando el ensamblador encuentra una macro, busca su definición e inserta las líneas que la macro representa como si estuviesen incluidas en el archivo fuente en esa posición.
+
+
+
+         * CONCLUSIONES
+
+
+             * De la practica podemos obtener que una vez tengas definida una macro tú puedes usarla en tu programa como una directiva de ensamblador ya que es muy util y se puede usar en cualquier momento del ejercicio.
+
+         * REFERENCIAS
+
+             * DIRECTIVAS DE TRATAMIENTO DE MACROS. (s. f.). [http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador%20AVRs/directivas/directivas_tratamiento_macros.htm](http://www.sc.ehu.es/sbweb/webcentro/automatica/web_avr/archivos/Ensamblador%20AVRs/directivas/directivas_tratamiento_macros.htm)
+
+
 * ## UNIDAD 4
 
