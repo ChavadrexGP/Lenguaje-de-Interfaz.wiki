@@ -22,84 +22,84 @@
 
     * <p align="center"> <img width="600"  src="https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/1.png"></p>
 
-En las siguientes páginas se presentan tres formas de utilizar el acceso a discos, siendo la primera lectura, la segunda escritura y la tercera calcular espacio libre en un disco.
+    * En las siguientes páginas se presentan tres formas de utilizar el acceso a discos, siendo la primera lectura, la segunda escritura y la tercera calcular espacio libre en un disco.
 
-AbsoluteRead:
+    * **AbsoluteRead:**
 
-Transfiere el contenido de uno o mas sectores del disco al buffer especificado, accesando directamente a los sectores lógicos. En caso de error, se enciende el bit de acarreo y AX contiene el código de error.
+        * Transfiere el contenido de uno o mas sectores del disco al buffer especificado, accesando directamente a los sectores lógicos. En caso de error, se enciende el bit de acarreo y AX contiene el código de error.
 
-_AbsoluteRead PROC NEAR
+               _AbsoluteRead PROC NEAR
 
-ARG Buffer:DWORD,
-Start:WORD,NumSect:WORD,
-Drive:BYTE= ArgLen                         →          Inicializar búfer.
+                ARG Buffer:DWORD,
+                Start:WORD,NumSect:WORD,
+                Drive:BYTE= ArgLen   →   Inicializar búfer.
 
-push bp                                               →           Almacenar en pila.
+                push bp   →    Almacenar en pila.
 
-mov bp,sp                                           →          Almacenar valor bp.
+                mov bp,sp   →   Almacenar valor bp.
 
-push bx                                                 →          Permitir acceso a  los argumentos.
+                push bx   →    Permitir acceso a  los argumentos.
 
-push cx                                                →           Salvar registros.
+                push cx   →    Salvar registros.
 
-push dx                                                →           Salvar registros.
+                push dx   →   Salvar registros.
 
-push ds                                                →           Salvar registros.
+                push ds   →   Salvar registros.
 
-mov al,Drive                                        →           Mover valor de Drive a al.
+                mov al,Drive   →    Mover valor de Drive a al.
 
-mov cx,NumSect                                →        Mover valor de NumSect a cx.
+                mov cx,NumSect   →   Mover valor de NumSect a cx.
 
-mov dx,Start                                      →          Mover valor de Start a dx.
+                mov dx,Start   →    Mover valor de Start a dx.
 
-lds bx,Buffer                                      →           Preparar para lectura.
+                lds bx,Buffer    →    Preparar para lectura.
 
 
-_AbsoluteWrite:
+    * **AbsoluteWrite:**
 
-Transfiere el contenido del búfer especificado a uno o más sectores de disco, accesando directamente a los sectores lógicos. En caso de error, se enciende el bit de acarreo y AX contiene el código de error.
+        * Transfiere el contenido del búfer especificado a uno o más sectores de disco, accesando directamente a los sectores lógicos. En caso de error, se enciende el bit de acarreo y AX contiene el código de error.
 
-_AbsoluteWrite PROC NEAR
+                _AbsoluteWrite PROC NEAR
 
-ARG Buffer:DWORD,Start:WORD,NumSect:WORD,Drive:BYTE= ArgLen    à           Inicializar búfer.
+                 ARG Buffer:DWORD,Start:WORD,NumSect:WORD,Drive:BYTE= ArgLen    à           Inicializar búfer.
 
-push bp                                 →          Almacenar en pila.
+                 push bp   →   Almacenar en pila.
 
-mov bp,sp                                           →          Almacenar valor bp.
+                 mov bp,sp   →   Almacenar valor bp.
 
-push bx                                               →           Permitir acceso a                                                                                                                                                              los argumentos.
+                 push bx   →    Permitir acceso a los argumentos.                                                                                                                                                   
 
-push cx                                                 →         Salvar registros.
+                 push cx    →    Salvar registros.
 
-push dx                                                 →          Salvar registros.
+                 push dx    →    Salvar registros.
 
-push ds                                                 →           Salvar registros.
+                 push ds    →   Salvar registros.
 
-mov al,Drive                                       →          Mover valor de Drive a al.
+                 mov al,Drive    →    Mover valor de Drive a al.
 
-mov cx,NumSect                               →          Mover valor de NumSect a cx.
+                 mov cx,NumSect   →    Mover valor de NumSect a cx.
 
-mov dx,Start                                       →          Mover valor de Start a dx.
+                 mov dx,Start    →   Mover valor de Start a dx.
 
-lds bx,Buffer                                       →          Preparar para escritura
+                 lds bx,Buffer   →   Preparar para escritura
 
-int 26h                                                   →          Ejecutar Interrupción 26h para escritura absoluta.
+                 int 26h     →    Ejecutar Interrupción 26h para escritura absoluta.
 
-pop bx                                                   →          Quitar de la pila valor de bx.
+                 pop bx    →    Quitar de la pila valor de bx.
 
-pop ds                                                   →          Quitar de la pila valor de ds.
+                 pop ds    →    Quitar de la pila valor de ds.
 
-pop dx                                                   →          Recuperar registros.
+                 pop dx     →    Recuperar registros.
 
-pop cx                                                   →           Recuperar registros.
+                 pop cx    →     Recuperar registros.
 
-pop bx                                                   →          Recuperar registros
+                 pop bx   →    Recuperar registros
 
-pop bp                                                   →          Recuperar registros.
+                 pop bp    →    Recuperar registros.
 
-ret ArgLen                                           →           Directiva de retorno.
+                 ret ArgLen    →     Directiva de retorno.
 
-_AbsoluteWrite ENDP                     →          Fin del procedimiento _AbsoluteWrite
+                 _AbsoluteWrite ENDP    →    Fin del procedimiento _AbsoluteWrite
 
  
 
