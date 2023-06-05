@@ -61,7 +61,7 @@
 
                 _AbsoluteWrite PROC NEAR
 
-                 ARG Buffer:DWORD,Start:WORD,NumSect:WORD,Drive:BYTE= ArgLen    à           Inicializar búfer.
+                 ARG Buffer:DWORD,Start:WORD,NumSect:WORD,Drive:BYTE= ArgLen à Inicializar búfer.
 
                  push bp   →   Almacenar en pila.
 
@@ -101,56 +101,136 @@
 
                  _AbsoluteWrite ENDP    →    Fin del procedimiento _AbsoluteWrite
 
+
+    * **FreeDiskSpace:**
+
+       * Devuelve en DX:AX el espacio libre en disco, expresado en Kilobytes. En caso de error, se enciende el bit de acarreo.
+
+              _FreeDiskSpace PROC NEAR
+
+                ARG Drive:BYTE= ArgLen    →     Inicializar.
+
+                push bp    →     Mover bp a pila.
+
+                mov bp,sp    →    Salvar bp.
+
+                push bx    →   Permitir acceso a los argumentos.
+
+                push cx    →    Salvar registros.
+
+                mov ah,36h    →     Cargar servicio 36h al registro ah.
+
+                mov dl,Drive    →    Preparar para ejecución.
  
+                int 21h     →     Ejecutar servicio 36h de la interrupción 21h.
 
-_FreeDiskSpace:
+                mul cx    →    Multiplicar por el valor en cx.
 
-Devuelve en DX:AX el espacio libre en disco, expresado en Kilobytes. En caso de error, se enciende el bit de acarreo.
+                mov cx,1024    →   Asignar 1024 a cx.
 
-_FreeDiskSpace PROC NEAR
+                div cx   →     Dividir entre cx para obtener el resultado en Kb.
 
-ARG Drive:BYTE= ArgLen                               →           Inicializar.
+                mul bx    →    Obtener espacio libre.
 
-push bp                                                              →           Mover bp a pila.
+                pop cx     →     Quitar cx de la pila.
 
-mov bp,sp                                                           →          Salvar bp.
+                pop bx    →     Recuperar registros.
 
-push bx                                                                 →          Permitir acceso a los argumentos.
+                pop bp     →    Recuperar registros.
 
-push cx                                                                 →          Salvar registros.
+                ret ArgLen    →     Directiva de retorno.
 
-mov ah,36h                                                         →           Cargar servicio 36h al registro ah.
-
-mov dl,Drive                                                       →           Preparar para ejecución.
-
-int 21h                                                                 →           Ejecutar servicio 36h de la interrupción 21h.
-
-mul cx                                                                   →           Multiplicar por el valor en cx.
-
-mov cx,1024                                                       →          Asignar 1024 a cx.
-
-div cx                                                                     →         Dividir entre cx para obtener el resultado en Kb.
-
-mul bx                                                                   →          Obtener espacio libre.
-
-pop cx                                                                   →           Quitar cx de la pila.
-
-pop bx                                                                   →          Recuperar registros.
-
-pop bp                                                                 →           Recuperar registros.
-
-ret ArgLen                                                           →          Directiva de retorno.
-
-_FreeDiskSpace                                                 →          Fin del procedimiento.
+                _FreeDiskSpace    →     Fin del procedimiento.
 
 
 * ## 4.3 Programación del puerto serial
 
+    * En lenguaje ensamblador se puede utilizar el puerto serial para el intercambio de datos, para lograrlo, se puede acudir a la interrupción 14H de la ROM-BIOS para configurar, leer, escribir o simplemente para conocer el estado del puerto; cada una de estas cuatro opciones es un servicio de la interrupción, y se seleccionan a través del registro AH.
+
+    * <p align="center"> <img width="600"  src="https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/11.png"></p>
+
+    * En todos los casos, el registro DX debe contener el número del puerto serie; el primero de ellos, COM1 se especifica como 00h.
+
+    * Para configurar o inicializar el puerto serie, bastará con utilizar el servicio 00 de la interrupción, colocando en el registro AL los valores equivalentes a los parámetros, como se puede observar en las tablas 4.3.2 a 4.3.6. Con éste método es posible obtener frecuencias de transmisión que van desde los 110 hasta los 9600 baudios.
+
+    * <p align="center"> <img width="600"  src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/3a073f87-f388-4f20-b2a4-04d5c25dc52c"></p>
+
+    * Para utilizar correctamente el puerto serial, es necesario conocer el significado de cada uno de sus bits
+
+    * <p align="center"> <img width="600"  src="https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/17.png"></p>
+
+
+    * Ejemplo:
+
+    * En este ejemplo se  utiliza el lenguaje ensamblador para configurar el puerto serial para 1200 baudios, sin bit de paridad, sin bit de parada y 8 bits, realizando el siguiente programa:
+
+          mov ah,0  →    servicio 00 de INT 14h: inicializa el puerto
+
+          mov a1,83 →   configuración: 1200 baudios, no paridad, sin bit de parada, 8 bits de datos
+
+          mov dx,00 →   Selecciona el puerto COM1
+
+          int 14   →   interrupción del BIOS
+
+          mov ah,4c  →   servicio 4ch de INT 21h: terminar
+
+          int 21    →   interrupción servicio del DOS
 
 * ## 4.4 Programación del puerto paralelo
 
+    * Es necesario saber que antes de utilizarlo, que el puerto paralelo se compone de los siguientes tipos de pines:
+
+        * **De estado:**
+
+            * Dan información al sistema al igual que el de control.
+
+        * **De datos:**
+
+            * Que son los más importantes, ya que por estos sale información crucial, la cual es la que se utiliza para mostrar las salidas de datos.
+
+            * Cada uno de los pines del puerto paralelo cuenta con un identificador y una función
+
+    * <p align="center"> <img width="600"  src="https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/18.png"></p>
+
+    * En lenguaje ensamblador, se puede leer un dato del puerto mediante la instrucción IN ó escribir un dato en el puerto con la instrucción OUT ,  en ambos casos el registro AL debe participar activamente en la instrucción, bien sea como fuente (en operaciones de escritura) o destino (en operaciones de lectura) del dato, como en los siguientes casos:
+
+                 out DX, AL          →         Lleva al puerto DX el contenido del registro AL
+                 in   AL,DX           →            Lleva al registro AL, el contenido del puerto DX
+
+    * Otra, exigencia, es que el número del puerto sobre el que se va a realizar la transferencia de datos debe estar señalado por el registro DX, a excepción de los casos en los cuales el número del puerto es inferior a 255 (FFh), en cuyo caso la instrucción que lee o escribe puede señalar directamente el puerto.
+
+    * La utilización del puerto paralelo en lenguaje ensamblador en comparación con otras opciones de entrada y salida de datos es la más sencilla.
 
 * ## 4.5 Programación híbrida
+    
+    * La programación hibrida consiste en mezclar lenguaje ensamblador con lenguajes de alto nivel, creando programas que aprovechen las ventajas de cada uno de estos, con el fin de que sean mas rápidos y eficientes.
 
+    * Para el siguiente ejemplo se utilizara lenguaje ensamblador y Turbo Pascal, el cual tiene compatibilidad directa con Turbo Ensamblador.
+
+    * Turbo Pascal permite escribir procedimientos y funciones en código ensamblador e incluirlas como parte de programas escritos en Pascal, para lo cual utiliza dos palabras reservadas: Assembler y Asm.
+
+    * Assembler permite indicarle a Turbo Pascal que la rutina o procedimiento que se está escribiendo está escrita en código ensamblador.
+
+    * Ejemplo:
+
+             Procedure Limpia_Pantalla;    →     Declaracion del procedimiento en Pascal.
+
+             Assembler;   →    Instrucción que indica que el código estará escrito en ensamblador.                                                                                           
+
+             AsmMov AX,0600h     →    Mover 0600h al registro AX.
+
+             Int 10h    →     Iniciar servicio 06h de la interrupción 10h, es decir, limpiar pantalla.                                                                     
+
+             End    →    Fin del procedimiento.
+
+    * El código del ejemplo anterior está escrito para Turbo Pascal, a pesar de que parece ser un programa de ensamblador.
 
 * ## 4.6 Programación de puerto usb
+
+    * El Bus Universal en Serie o USB por sus siglas en inglés, es un bus estándar industrial que define los cables, conectores y protocolos utilizados en bus para conectar, comunicar y proveer de alimentación eléctrica a dispositivos y periféricos.
+
+    * Fue creado por las empresas que buscaban unificar la forma de conectar periféricos a los equipos, y aunque su versión 1.0 se publicó en 1996, no fue sino hasta 1998 con la especificación 1.1 que se comenzó a utilizar de forma masiva.
+
+    * La utilización del puerto USB en ensamblador es con los objetivos principales de reorientar la utilización de los periféricos para que tengan mejor rendimiento y utilizar al máximo sus capacidades, así como poder crear nuevos periféricos.
+
+    * Se puede utilizar el puerto USB para trabajar con dispositivos externos.
