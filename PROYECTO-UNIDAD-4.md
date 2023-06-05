@@ -37,7 +37,8 @@
              * Como resultado se obtuvieron la ejecucion del cambio o muestra de el mensaje en la terminal.
 
 
-             * <p align="center"> <img width="750" src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/05e82fde-a707-424d-b4e3-c4e1cde205e4"> </p>
+             * <p align="center"> <img width="750" src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/e3d8dcc2-dd63-453a-aa59-c66231b5e356"> </p>
+
 
 
          * ANÁLISIS
