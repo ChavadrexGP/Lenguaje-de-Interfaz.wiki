@@ -1,5 +1,5 @@
 # Proyecto Unidad 4
-
+*
     * ### SUMA DE LISTA DE NUMEROS
 
          * RESUMEN
@@ -24,8 +24,13 @@
              * _Este es el codigo para mostrar y modificar cosas que la pantalla de la terminal_
                  
 
-             * <p align="center"> <img width="750" src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/ca657285-a9e1-44c1-81bf-53c1402ef5f5"> </p>
-            
+             * <p align="center"> <img width="750" src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/a22b4880-8e04-4393-9c56-9b999fb41fb9"> </p>
+
+             * <p align="center"> <img width="750" src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/12de0d6c-0512-4aec-b562-1f8302e20fb3"> </p>
+
+             * <p align="center"> <img width="750" src="https://github.com/ChavadrexGP/Lenguaje-de-Interfaz/assets/111896058/21c9f985-95bb-4431-8a2b-78fa87a023eb"> </p>      
+      
+
 
          * RESULTADOS
 
